@@ -1,5 +1,5 @@
 ## Trans-Radial Electrical Bioimpedance Velocimetry (TREV)
-Don Bernstein, Alan Macy & Scott Grafton
+Primer by Don Bernstein, Alan Macy & Scott Grafton
 
 A bioimpedance technique known as Trans-Radial Electrical bioimpedance Velocimetry (TREV) measures impedance across the length of the forearm (Bernstein, 2009; Bernstein, Henry, Banet, & Dittrich, 2012). TREV obtains a pulsatile impedance signal arising from changes of blood velocity within the forearm arteries. TREV uses a, simple strip, four-electrode array on the forearm. It is easy to apply and, unlike transthoracic methods, is user-friendly.  The method was developed and patented by Don Bernstein MD.
 
