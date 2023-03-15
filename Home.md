@@ -27,7 +27,7 @@ Unlike the complicated array of eight or more chest-worn electrodes and unwieldy
 The following is a review of the TREV impedance signal and its transforms along with their physiologic interpretation. To aid in this interpretation, a variety of interventions are used as examples.
 
 ### IIa. Cardiac contractility
-1. The impedance wave. When blood flows through an artery, intraluminal red blood cells will tend to align with the flow to reduce resistance. This change in orientation will reduce electrical impedance measured parallel to the flow. The parallel orientations of the radial and ulnar arteries in the forearm are well suited for this measurement. 
+1: The impedance wave. When blood flows through an artery, intraluminal red blood cells will tend to align with the flow to reduce resistance. This change in orientation will reduce electrical impedance measured parallel to the flow. The parallel orientations of the radial and ulnar arteries in the forearm are well suited for this measurement. 
 
 The following figure demonstrates the ECG wave in channel 1 (in mvolts) and Z(t) = impedance (in units of ohms/s) along the forearm in channel 2. Note that the convention in impedance cardiography is to use units Z = ohms per second. This departs from usage of Z in other branches of physics where Z is a static measure of impedance and expressed in units of ohms (Bernstein, Henry, Banet, & Dittrich, 2012). To aid in visualization, the data represents 10 heart beats averaged together. Notice how there is an abrupt drop in impedance shortly after the QRS complex of the ECG.
 
