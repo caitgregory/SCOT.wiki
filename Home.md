@@ -17,3 +17,12 @@ Unlike the complicated array of eight or more chest-worn electrodes and unwieldy
 -	Cannot detect excess lung fluid, such as pulmonary edema in heart failure
 -	Inaccurate in the presence lower arm lymphedema (rare)
 -	Inaccurate in presence of upper extremity arterial obstruction (i.e. subclavian artery stenosis), especially in the elderly (7%) (rare in both arms).
+
+## I. Electrode placement and TREV measurement using Biopac equipment
+
+![TREV1](https://user-images.githubusercontent.com/39175662/225456257-289f63a2-74d2-4089-b187-365e43670a0c.png)
+
+## II. Cardiac physiology measures obtained from TREV impedance signal
+
+The following is a review of the TREV impedance signal and its transforms along with their physiologic interpretation. To aid in this interpretation, a variety of interventions are used as examples.
+
