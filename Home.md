@@ -26,3 +26,4 @@ Unlike the complicated array of eight or more chest-worn electrodes and unwieldy
 
 The following is a review of the TREV impedance signal and its transforms along with their physiologic interpretation. To aid in this interpretation, a variety of interventions are used as examples.
 
+### IIa. Cardiac contractility
