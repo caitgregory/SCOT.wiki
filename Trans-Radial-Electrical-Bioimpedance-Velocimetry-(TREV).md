@@ -233,7 +233,17 @@ Because the arterial system is compliant and not made of rigid pipes, the relati
 
 **Derivation of LV-dP(t)/dt<sub>max</sub>**
 
-Pressure P=F/A [Eq 1]
+Pressure P=F/A [Eq 1]  
 Where F = force and A = surface area = cm<sup>2</sup>
 
 Further,  F = mass x acceleration = ma = dv/dt in units g*cm/s<sup>2</sup> [Eq 2]
+
+Where the adynamic or static change in pressure ΔP = dF/dA [Eq 3]
+
+The dynamic change in Pressure with respect to time is ΔP(t) = dF(t) / dA(t) [Eq 4]
+
+During the isovolumic phase of cardiac contraction, dA = 0, is a constant; hence, the left ventricular isovolumic rate of change of Pressure, LV-dP(t)/dt = d(F(t)/A)/dt [Eq 5]
+
+This quotient (Eq 5) represents the force of contraction of the myocardial muscle fibers accelerating against a bolus of non-compressible blood (F = ma).  During the isovolumic phase of LV systole, the internal surface area and volume of the LV does not change; A is thus a constant which is non-differentiable . Rearranging:
+
+LV*dP(t)/dt = (1/A)*
