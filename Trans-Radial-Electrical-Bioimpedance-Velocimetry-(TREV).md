@@ -52,4 +52,8 @@ _Before exercise:_
 
 _After exercise:_
 ![image](https://user-images.githubusercontent.com/39175662/225742794-550ab827-4a4e-481b-8019-6e8d5f4b76a4.png)
+Heart rate has increased from 65.1 to 96.9 BPM (48%). Contractility (measured from the jerk) increased from to 9.75 to 18.92 ohms/sec^3 (94%). There is also a shortening of the SFT (38%).
 
+**Contractility - Example 2: The Cold Pressor Test**
+
+TREV Strip Electrode Array was placed on the left arm of a participant. The right arm was repeatedly inserted into an ice bath.  By visual inspection alone it is possible to observe considerable beat by beat increases in Left Ventricular Contractility (channel 10) and Acceleration (channel 9) after right arm is inserted into water/ice bath.
