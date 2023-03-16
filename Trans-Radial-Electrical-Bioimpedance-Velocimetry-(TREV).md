@@ -133,3 +133,63 @@ If a real time blood pressure measurement is available, it is possible to estima
 
 ## IIe. Heart Rate and Heart Rate Variability
 Heart rate can be determined from the peaks of the acceleration time series, dZ/dt. From this, any number of techniques can be used to estimate heart rate variability.
+
+# III. Practical Methods
+
+## IIIa. Biopac configuration
+Equipment Setup: MP160WSW, AMI100D, NICO100D, ECG100D
+
+![image](https://user-images.githubusercontent.com/39175662/225761837-7610115d-a38c-408c-b55f-19a72b00779f.png)
+
+ANALOG INPUTS
+CH1: Z (Velocity)
+CH2: dZ/dt (Acceleration)
+CH3: ECG
+
+CALCULATION CHANNELS
+CH1 > CH40: Z (DC-15Hz)
+CH2 > CH41: Acceleration (0.5 - 15Hz)
+CH3 > CH42: ECG (0.1 - 35Hz)
+CH42 > CH43: ECG (50/60 Hz Notch)
+
+## IIIb. The effect of electrode placement on TREV measurements
+
+The following plots illustrate basic effects of inter-electrode distances along the forearm, collected in the same participant using theBioPac NICO100D.  All plots are 10 beat averages.
+
+![image](https://user-images.githubusercontent.com/39175662/225762383-f3900b7e-d061-4fff-aea0-2f321e252f33.png)
+TREV Supine Measure **(15 cm Voltage Electrode Spacing)**
+
+![image](https://user-images.githubusercontent.com/39175662/225762489-fdbbb619-6686-471d-a8a0-f8c56887d1d4.png)
+
+TREV Supine Measure **(14 cm Voltage Electrode Spacing)**
+
+![image](https://user-images.githubusercontent.com/39175662/225762522-4e6ba0d6-abbe-4f3f-ac64-1379992948f6.png)
+TREV Supine Measure **(7cm Voltage Electrode Spacing)**
+
+Note that the inner electrode spacing affects the value of the base impedance Z0(TREV).  As the spacing reduces, the base impedance drops.  Also, the Distance (SD) waveform varies in relation to the base impedance (Zo).  As base impedance drops, so do the measured SD values. Thus, interpretation of TREV cardiac measures should be based on individual subject specific variance.
+
+## IIIc. Relationship of Transthoracic stroke volume, TREV–Stroke Distance and Z0(TREV)
+![image](https://user-images.githubusercontent.com/39175662/225763027-5d50e7b7-af4d-4631-8805-dcb947e995fc.png)
+
+where SV(transthoracic) is the stroke volume estimated by conventional ICG of the thorax, Z0(TREV) is the baseline impedance of the forearm. We can estimate a scaling factor (K2) that relates TREV and SV(transthoracic). 
+
+In the above case: W(kg) = 100kg, SV (transthoracic) = 100 ml
+
+K2 (TREV) varies between 7 and 12 depending on the inner electrode locations on the forearm, assuming SD is registered in milli-ohms.  K2(TREV) has units of ml/kg
+
+15cm spacing:  (11.61/91.96) = 1/K2(TREV) -> K2(TREV) = 7.9
+14cm spacing:  (11.14/84.49) = 1/K2(TREV) -> K2(TREV) = 7.5
+7.5cm spacing:  (4.66/46.58) = 1/K2(TREV) -> K2(TREV) = 10
+
+Relationship of Transthoracic stroke volume, TREV-contractility and Z0(TREV)
+
+![image](https://user-images.githubusercontent.com/39175662/225762943-aaa5e2bf-8a98-4d7a-80a3-009e9187d880.png)
+
+Here, we estimate the scalar K1 (TREV) to relate stroke volume and dZ/dt-max. 
+K1 (TREV)  varies between 25 and 35 depending on the inner electrode locations on the forearm. K1(TREV) has units of ml/kg
+
+In the above case: W(kg) = 100kg, SV (transthoracic) = 100 ml
+
+15cm spacing:  sqrt(1.532/91.96)*0.262 = 1/K1(TREV) -> K1(TREV) = 29.6
+14cm spacing:  sqrt(1.135/84.49)*0.287 = 1/K1(TREV) -> K1(TREV) = 30.1
+7.5cm spacing: sqrt(0.869/46.58)*0.209 = 1/K1(TREV) -> K1(TREV) = 35.0
