@@ -229,9 +229,9 @@ Figure 3
 **Relationship to TREV:** The 2nd time-derivative, d^2Z(t)/dt^2 max (ohm/s^3) is an index of Contractility. This Contractility Index occurs at the instant of aortic valve opening, before any volume changes occur. In essence, this Contractility Index is the ohmic image of isovolumic dP(t)/dt max and the rate of change of dP(t)/dt max, which is, d^2P(t)/dt^2 max.   This Contractility Index is a valid alternative to historical isovolumic contractility indexes.
 
 # V. Principal Equations 
-Because the arterial system is compliant and not made of rigid pipes, the relationship between changes of pressure distal to the aortic valve and left ventricular pressure are not 1:1. Here, we develop analytical methods for the assessment of Isovolumic Rate of Change of Left Ventricular Pressure (LV-dP(t)/dt), Ejection Rate of Change of Radial Artery Pressure (RA-dP(t)/dt), and Dynamic Compliance of the vasculature.
+Because the arterial system is compliant and not made of rigid pipes, the relationship between changes of pressure distal to the aortic valve and left ventricular pressure are not 1:1. Here, we develop analytical methods for the assessment of Isovolumic Rate of Change of Left Ventricular Pressure (<sub>LV</sub>dP(t)/dt), Ejection Rate of Change of Radial Artery Pressure (<sub>RA</sub>dP(t)/dt), and Dynamic Compliance of the vasculature.
 
-**Derivation of LV-dP(t)/dt<sub>max</sub>**
+**Derivation of <sub>LV</sub>dP(t)/dt<sub>max</sub>**
 
 Pressure P=F/A [Eq 1]  
 Where F = force and A = surface area = cm<sup>2</sup>
@@ -242,17 +242,17 @@ Where the adynamic or static change in pressure ΔP = dF/dA [Eq 3]
 
 The dynamic change in Pressure with respect to time is ΔP(t) = dF(t) / dA(t) [Eq 4]
 
-During the isovolumic phase of cardiac contraction, dA = 0, is a constant; hence, the left ventricular isovolumic rate of change of Pressure, LV-dP(t)/dt = d(F(t)/A)/dt [Eq 5]
+During the isovolumic phase of cardiac contraction, dA = 0, is a constant; hence, the left ventricular isovolumic rate of change of Pressure, <sub>LV</sub>dP(t)/dt = d(F(t)/A)/dt [Eq 5]
 
 This quotient (Eq 5) represents the force of contraction of the myocardial muscle fibers accelerating against a bolus of non-compressible blood (F = ma).  During the isovolumic phase of LV systole, the internal surface area and volume of the LV does not change; A is thus a constant which is non-differentiable . Rearranging:
 
-LVxdP(t)/dt = (1/A)x(dF(t)/dt) [Eq 6]
+<sub>LV</sub>dP(t)/dt = (1/A)x(dF(t)/dt) [Eq 6]
 
 At the instant prior to opening of the aortic valve, dF(t)/dt is at maximum dF(t)/dt<sub>max</sub>, generating the maximum isovolumic rate of change of pressure during left ventricular systole
 
-LVxdP(t)/dt<sub>max</sub> = (1/A)x(dF(t)/dt<sub>max</sub>) [Eq 7]
+<sub>LV</sub>dP(t)/dt<sub>max</sub> = (1/A)x(dF(t)/dt<sub>max</sub>) [Eq 7]
 
-LV-dP/dt<sub>max</sub> is generated in the time domain of isovolumic contraction (IVCT, isovolumic contraction time). The onset of IVCT begins with closure of the mitral valve (MVC) and terminates at an instant prior to aortic valve opening (AVO) as shown in Figure 1. LV-dP(t)/d<sub>tmax</sub> and IVCT are equivalently reciprocal to each other. That is, the shorter of the IVCT inversely implies a greater magnitude of dP(t)/dt<sub>max</sub>. Thus, IVCT and dP(t)/dt<sub>max</sub> are inversely equivalent to one another with respect to LV contractility.
+<sub>LV</sub>dP/dt<sub>max</sub> is generated in the time domain of isovolumic contraction (IVCT, isovolumic contraction time). The onset of IVCT begins with closure of the mitral valve (MVC) and terminates at an instant prior to aortic valve opening (AVO) as shown in Figure 1. <sub>LV</sub>dP(t)/d<sub>tmax</sub> and IVCT are equivalently reciprocal to each other. That is, the shorter of the IVCT inversely implies a greater magnitude of dP(t)/dt<sub>max</sub>. Thus, IVCT and dP(t)/dt<sub>max</sub> are inversely equivalent to one another with respect to LV contractility.
 
 **Influences of Preload and Afterload: **
 
