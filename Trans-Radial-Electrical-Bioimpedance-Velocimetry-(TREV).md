@@ -325,3 +325,162 @@ Rearranging and simplifying the variables of dC(t)/dt x dP(t)/dt yields:
 
 d<sup>2</sup>V(t)/dt<sup>2</sup> = (cm<sup>3</sup>⋅cm⋅s<sup>2</sup> / g)/s x (g⋅cm)/s<sup>2</sup>⋅cm<sup>2</sup>)/s = mL / s<sup>2</sup> = Acceleration [Eq 18]
 
+The information provided in this document represents an analytical unpublished and novel approach to the better understanding of the peak rate of change of pressure of the left ventricular isovolumic phase of systole, LV-dP(t)/dt<sub>max</sub>, and in the ejection phase, proximal aortic dP(t)/dt<sub>max</sub>, and radial artery dP(t)/dt<sub>max</sub>, (RA-dP(t)/dt<sub>max</sub>). In contrast to an analytical approach to this subject, using concrete mathematical theory, which is universally understood, most discussions that approach this subject explain these phenomena solely in subjective verbal explanations. In conclusion, it can be reliably stated that, by differentiating isovolumic LV-dP(t)/dt<sub>max</sub>, it clearly demonstrates that this parameter is solely a function of the rate of change of force dF(t)/dt. By contrast, reduced peripheral systemic arterial dP(t)/dt<sub>max</sub> is multifactorial, and not only a function of reduced downstream dF(t)/dt<sub>max</sub>. It is also affected by the downstream tapering of the peripheral arteries, where the increased pulse pressure entails reduction in vessel compliance C, ΔV/ΔP, and time varying increased elastance ΔP/ΔV, which are caused by progressive thickening h and reduction of luminal radius r, internal and cross-sectional area A, and reduced intraluminal volume V.
+
+**Detailed Explanation of Contractility**
+
+![image](https://user-images.githubusercontent.com/39175662/225771296-f32475af-17fe-44ef-8e13-3e7e47b587d0.png)
+
+Figure 6
+
+The pressure volume loop in Figure 6 shows that increased Stroke Volume (SV) is a consequence of increased dP/dt<sub>max</sub>. The salient aspects of TREV:
+
+* Stroke Contractility:  the derivative of Acceleration (ohms/sec<sup>3</sup>)
+* Stroke Acceleration: dZ/dt (ohms/sec<sup>2</sup>)
+* Stroke Velocity: the integral of Acceleration (ohms/sec)
+* Stroke Distance: the integral of Stroke Velocity (ohms)
+* Stroke Cardiac Output: Stroke Distance x Heart Rate
+
+Regarding the slope of the LV end-systolic pressure-volume relationship (LV-ESPVR), consider point 4, which represents LV-ESP, the greater this value implies that, the greater the intrinsic contractility of the LV. This generates the highest isovolumic pressure (point 2 to point 3) and rate of change of pressure (dP(t)/dt<sub>max</sub>) (point 2 to point 3). The longer the ejection phase of LV systole (point 3 to point 4) at the greatest ejection rate of LV volume, will generate the smallest end-systolic volume (point 1).
+
+![image](https://user-images.githubusercontent.com/39175662/225771561-961f12ec-fc14-4188-9903-a14ce28fe94f.png)
+
+Figure 7
+
+In Figure 7, note that, at aortic valve closure (point 4 on Figure 6) the  higher pressure at aortic valve closure at the dicrotic notch, LV-EDV(blue line) is inversely related to the ventricular end-systolic pressure (red line). This is precisely the relationship of point 4 and point 1 on figure 6. Specifically, as point 4 moves up and to the left, left ventricular end-systolic volume (point 1) moves the left as well. At a constant LV-EDV, with the end-systolic volume moving to the left, produces increased SV. That is, the arrow in the middle of the ESPVR increases in breadth. The smaller the LV-ESV simply means that a greater percentage of the LV-EDV has been ejected. Putting this description in clinical context, the smaller the LV-ESV, the higher the ejection fraction (EF). The EF is given mathematically as, (LVEDV-LVESV/LVEDV). This means that, the larger the numerator, the higher the quotient, which represents a higher EF. Since SV = LVEDV-LVESV, the EF can be expressed as, SV/LVEDV. The greater the slope of the ESPVR, the greater the EF. Clearly, the highest LV pressure, attained in the shortest period of time from closure of the mitral valve to aortic valve opening (points 2 to 3 on the ESPVR), and generating the greatest volume of blood ejected during the ejection phase of LV systole, represents the power of the heart considered as a reciprocating mechanical pump. Thus, the higher the LV-ESP, in conjunction with the smallest LV-ESV generates a greater slope (pressure increases on the y-axis, as ESV decreases on the x-axis).
+
+**Frank-Starling Mechanism**
+
+The hemodynamic consequences of optimizing Left Ventricular End Diastolic Volume (LVEDV), according to the Frank-Starling mechanism, increases Stroke Volume (SV) by increasing dP/dt max as a consequence of stretch of the LV myocardial fibers.  The most important parameter to optimize is dP/dt max, which increases SV.  Starling’s mechanism is not directly associated with homeometric autoregulation , which depends on afterload. Starling’s mechanism depends on heterometric autoregulation, which is associated with increased preload. Increasing preload causes increased stretch of the ventricular myocardium, and by heterometric mechanisms generates increased force of contraction (i.e. increased Left Ventricular Isovolumic dP(t)/dt<sub>max</sub>).
+
+Ventilation modulates the TREV base impedance.  Inspiration reduces SV and expiration increases SV. During inspiration, the induced negative intrathoracic pressure causes right ventricular volume to decrease. This also causes pulmonary artery flow to decrease, as well as pulmonary venous flow into the left atrium. These events result in reduced left ventricular end-diastolic volume, which is, in effect, reduction in preload. The reduced preload results in reduced SV. Upon expiration, the negative intrathoracic pressure decreases, effectively allowing greater flow into the right ventricle. Increased right ventricular preload results in increased right ventricular SV. Increased blood flow in the pulmonary artery results in increased pulmonary venous flow to the left atrium, resulting in increased left atrial volume. Upon passive flow from the left atrium, in addition to active contraction of the left atrium, results in increased left ventricular end-diastolic volume (LVEDV). Increased LVEDV effectively increases LV preload. Additionally, stretch of the left ventricular myocardium increases the force of contraction by means of heterometric autoregulation. This form of increasing contractility by myocardial stretch is known as the Frank-Starling Mechanism, otherwise known as Starling's Law of the heart. Because the peaks of dZ/dt (i.e. dZ(t)/dt<sub><sub>max</sub></sub>) do not follow the respiratory variations, two mechanisms are operative in this clinical scenario. First, respiratory variation affects the base impedance. When transradial Zo increases, dZ/dt<sub>max</sub> increases. When transradial Zo decreases, dZ/dt<sub>max</sub> decreases. The second method operative with ventilatory oscillations is discussed above. In other words, dZ/dt<sub>max</sub> is affected by 1) ventilatory variations in Zo, and 2) SV variations due to variations in LV preload with ventilatory oscillations.  The asynchronous undulations show with the magnitude of dZ/dt<sub>max</sub>, are of dual origin, as discussed above. This is mechanically-induced ventilatory modulated hemodynamics.
+
+# Further Reading:
+
+Antonini L, Auriti A, Pasceri V, et al. “Optimization of the atrioventricular delay in sequential biventricular pacing: physiologic bases, critical review, and new purposes,”  Europace 2012; 14:929-938
+
+Bernstein DP et al. “Apparatus and Method for determining an approximation of the stroke volume and cardiac output of the heart,” Patent No.: US 6,5111,438 B2. Date of Patent: 28 Jan 2003
+
+Bernstein DP. “Apparatus for determination of stroke volume using the brachial artery,” Patent No.: US 7,261,697. Date of patent: 28 Aug 2007.
+
+Bernstein DP. “Apparatus and method for determination of stroke volume using the brachial artery,”  Patent No.: US 7,806,830 B2. Date of Patent: 5 Oct 2010.
+
+Bernstein DP. “Method and Apparatus for determination of left ventricular stroke volume and cardiac output using the arteries of the forearm,” Patent No.: US 9,451,888 B1. Date of patent: 27 Sept 2016.
+
+Bernstein DP. “Method and Apparatus for determination of left ventricular stroke volume and cardiac output using the arteries of the forearm by means of integration technique,” Patent No.: US 10,524,668 B2. Date of patent: 7 January 2020.
+
+D.P. Bernstein, “Impedance cardiography: pulsatile blood flow and the biophysical and electrodynamic basis for the stroke volume equations,” J. Electr. Bioimp., vol. 1, pp. 2-17, Dec. 2010.
+
+D.P. Bernstein, and H.J. Lemmens, “Stroke volume equation for impedance cardiography,” Med. Biol. Eng. Comput., vol. 43, pp. 443- 450, Jul. 2005.
+
+Bernstein DP.  “Oxygen transport and utilization in trauma: with special reference to hemorrhagic  shock and the rationale for transfusion,” In Capan LM, Miller SM, Turndorf H (Eds). Trauma Anesthesia and Intensive Care. J.B. Lippincott, Philadelphia. 1991: pp. 115-166
+
+Bernstein DP et al. “Validation of stroke volume and cardiac output by electrical interrogation of the brachial artery in normals: assessment of strengths, limitations, and sources of error,”  J Clin Monit Comput. 2015; 29:789-800.
+
+Bernstein DP. Cardiovascular Physiology.  In Alvarez A. Brodsky JB, Lemmens H. (Eds.). “Morbid Obesity: Perioperative Management,” 2nd edition. Cambridge University Press. 2010. pp. 1-18.
+
+Bernstein DP. Impedance Cardiography. “Pulsatile blood flow and the biophysical and electrodynamic basis of the stroke volume equations,”  J Electr Bioimp. 2010; 1:2-17
+
+Bernstein, D.P., Henry, I.C., Banet, M.J., & Dittrich, T. (2012). Stroke volume obtained by electrical interrogation of the brachial artery: transbrachial electrical bioimpedance velocimetry. Physiological Measurement, 33, 629-649.
+
+Bertini M, Delgado V, Bax JJ, et al. “Why, how and when do we need to optimize the setting of cardiac resynchronization therapy?” Europace 2009; 11:v46-v57
+
+J.M. Bland, and D.G. Altman, “Statistical methods for assessing agreement between two methods of clinical measurement,” Lancet, vol. 1, pp. 307-310, Feb. 1986.
+
+Brabham WW, Gold MR. “The role of AV and VV optimization for CRT,” J Arrhythmia 2013; 29:153-161
+
+Braun MU, Schnabel A, Rauwolf T, et al. “Impedance cardiography as a noninvasive technique for atrioventricular interval optimization in cardiac resynchronization therapy,”  J Interventional Card Electrophysiol. 2005; 13:223-229
+
+D. Chemla, P. Demolis, M. Thyrault, D. Annane, Y. LeCarpentier, and J.F. Giudicelli, “Blood flow acceleration in the carotid and brachial arteries of healthy volunteers: respective contributions of cardiac performance and local resistance,” Fundam. Clin. Pharmacol., vol. 10, pp. 393-399, Feb. 1996.
+
+D. Chemla, J. Levenson, P.Valensi, Y. LeCarpentier, J.C. Pourny, I.P. Merli, and A. Simon, “Effect of Beta adrenoceptors and thyroid hormones on velocity and acceleration of peripheral arterial flow in hyperthyroidism,” Am. J. Cardiol., vol. 65, pp. 494-500, Feb. 1990.
+
+Chin KL, Skiba M, Tonkin A, et al. “The treatment gap in patients with chronic systolic heart failure: a systematic review of evidence-based prescribing in practice,” Heart Fail Rev 2016; 21:675-697
+
+L.A. Critchley, R.M. Calcroft, P.Y. Tan, J. Kew, and J.A. Critchley, “The effect of lung injury and excessive lung fluid, on impedance cardiac output measurements, in the critically ill,” Intensive Care Med., vol. 26, pp. 679-685.
+
+L.A. Critchley, and J.A. Critchley, “A meta-analysis of studies using bias and precision statistics to compare cardiac output measurement techniques,” J. Clin. Monit. Comput., vol. 15, pp. 85-91, Feb. 1999.
+
+Daubert C, Behar N, Martins RP, et al. “Avoiding non-responders to cardiac resynchronization therapy: a practical guide,” Eur Heart J 2017; 38:1463-1472
+
+Desai AS. “Heart failure with preserved ejection fraction,”  J Am Coll Cardiol 2013; 62:272-274
+
+DE Vecchis R, Ariano C. “Aldosterone receptor antagonists decrease mortality and cardiovascular hospitalizations in chronic heart failure with reduced ejection fraction, but not in chronic heart failure with preserved ejection fraction: a meta-analysis of randomized controlled trials,” Minerva Cardioangiol 2017; 65:427-442
+
+Dillier R, Kobza R, Erne s, et al. “Noninvasive detection of left-ventricular systolic dysfunction by acoustic cardiography in atrial fibrillation,” Cardiol Res Pract. 2011; article ID 173102. 7 pages. 
+
+Dupuis JM, Kobeissi A, Vitali L, et al. “Programming optimal atrioventricular delay in dual chamber pacing using peak endocardial acceleration: comparison with a standard echocardiographic procedure,” Pacing Clin Electrophysiol 2003; 26:210-213
+
+Figueroa ML, Peters JI. “Congestive heart failure: diagnosis, pathophysiology, therapy, and implications for respiratory care,” Respir Care 2006; 51:403-412
+
+R.L. Gaw, B.H. Cornish, and B.J. Thomas, “The electrical impedance of blood flowing through rigid tubes: a theoretical investigation,” IEEE Trans. Biomed. Eng., vol. 55, pp. 721-727, Feb. 2008.
+
+Gold MR, Yu Y, Singh JP, et al. “Effect of interventricular electrical delay on atrioventricular optimization for cardiac resynchronization therapy,” Circ Arrhythm Electrophysiol 2018 (August); 11:1-9
+
+Goldhaber JI, Hamilton MA. “Role of inotropic agents in the treatment of heart failure,” Circulation 2010; 121:1655-1660
+
+Hasan A, Abraham WT, Quinn-Tate L, et al. “Optimization of cardiac resynchronization devices using acoustic cardiography: a comparison with echocardiography,” CHF 2006; 12:25-31
+
+Heinroth KM, Elster M, Nuding S, et al. “Impedance cardiography: a useful and reliable tool in optimization of cardiac resynchronization devices,” Europace 2007; 9:744-750
+
+Houthuizen P, Bracke FL. “Atrioventricular and interventricular delay optimization in cardiac resynchronization therapy: physiologic principles and overview of available methods,” Heart Fail Rev 2011; 16:263-276
+
+Inamdar AA, Inamdar AC. “Heart failure: diagnosis, management and utilization,”  J Clin Med 2016; 5: 7-28
+
+Katz SD. “Pathophysiology of chronic systolic heart failure: a review from the periphery,” Ann Am Thorac Soc 2018; 15:S38-S41
+
+Khan FZ, Virdee MS, Hutchinson J, et al. “Cardiac resynchronization therapy using noninvasive cardiac output measurement,” Pacing Clin Electrophysiol 2011; 34:1527-1536
+
+A.J. Lee, J.H. Cohn, and J.S. Ranasinghe, “Cardiac output assessed by invasive and minimally invasive techniques,” Anesthesiol. Res. Pract., vol. 2011, pp. 1-15, ID 475151, Jul. 2011.
+
+Lim SH, Lip GY, Sanderson JE. “Ventricular optimization of biventricular pacing: a systematic review,” Europace 2008; 10:901-906
+
+Lorne E, Mahjoub Y, Diouf M, et al. “Accuracy of impedance cardiography for evaluating trends in cardiac output: a comparison with oesophageal Doppler,” Br J Anaesth 2014; 113:596-602
+
+McKinley LM, Bernstein DP, Bravo R. “Optic function monitoring process and apparatus,” Patent no.:  US  8,862,217 B2. Date of patent: 14 Oct 2014.
+
+Melzer C, Borges AC, Knebel F, et al. “Echocardiographic AV-interval optimization in patients with reduced left ventricular function,” Cardiovasc Ultrasound 2004; 2:30
+
+Nazario LR, Silva PM, Pocinho RM, et al. “Good agreement between echocardiography and impedance cardiography in the assessment of left ventricular performance in hypertensive patients,” Clin Exp Hypertens 2018; 40:461-467
+
+Normand C, Linde C, Singh J, et al. “Indications for cardiac resynchronization: a comparison of the major international guidelines,” JACC Heart Fail 2018; 6:308-316
+
+Ovsyshcher I, Zimlichman R, Katz A, et al. “Measurements of cardiac output by impedance cardiography in pacemaker patients at rest: effects of various atrioventricular delays,” J Am Coll Cardiol 1993; 21:761-767
+
+Owen JS, Khatib S, Morin DP. “Cardiac resynchronization therapy,” The Ochsner Journal 2009; 9:248-256
+
+Osypka M. “Method and apparatus for automatic determination of hemodynamically optimal cardiac pacing parameter values,” US Patent No. US 8,219,195 B2. Date of Patent: Jul 10, 2012
+
+C.M. Otto, “Textbook of Clinical Echocardiography,” 4th ed, Philadelphia, PA: Saunders Elsevier, 2009, pp. 1-23.
+
+Parmley WW. “Pathophysiology of congestive heart failure,” Am J Cardiol 1985; 56:7A-11pp
+
+P.J. Peyton, and S.W. Chong, “Minimally invasive measurement of cardiac output during surgery and critical care: a meta-analysis of accuracy and precision,” Anesthesiology, vol. 113, pp. 1220-1235, Nov. 2010.
+
+E. Raaijmakers, T.J. Faes, P.W. Kunst, J. Bakker, J.H. Rommes, H.G. Goovaerts, and R.M. Heethaar, “The influence of extravascular lung water on cardiac output measurements using thoracic impedance cardiography,” Physiol. Meas., vol. 19, pp. 491-499, Feb. 1995.
+
+Santangeli P, Di Biase L, Pelargonio G, et al. “Cardiac resynchronization therapy in patients with mild heart failure: a systematic review and meta-analysis,”  J Interv Card Electrophysiol 2011; 32:125-135
+
+Sawhney NS, Waggoner AD, Garhwal S, et al. “Randomized prospective trial of atrioventricular delay programming for cardiac resynchronization therapy,” Heart Rhythm 2004; 1:562-567
+
+Strickberger SA, Conti J, Daoud EG, et al. “Patient Selection for cardiac resynchronization therapy. Circulation,” 2005; 111:2146-2150
+
+Turcott RG, Witteles RM, Wang PJ, et al. “Measurement precision in the optimization of cardiac resynchronization therapy,” Circ Heart Fail. 2010; 3:395-404
+
+Turley AJ, Raja SG, Salhiyyah K, et al. “Does cardiac resynchronization therapy improve survival and quality of life in patients with end-stage heart failure?” Interactive CardioVascular and Thoracic Surgery. 2008; 7:1141-1147
+
+Urbanek B, Chudzik M, Klimczak A, et al. “Whether noninvasive optimization of AV and VV delays improves the response to cardiac resynchronization therapy,” Cardiology J 2013; 4:411-417
+
+Urbanek B, Kaczmarek K, Klinczak A, et al. “Potential benefit of optimizing atrioventricular and interventricular delays in patients with cardiac resynchronization therapy,” Indian J Med Res 2017; 146:71-77
+
+Vijayvergiya R, Gupta A. “Comparison of echocardiography and device based algorithm for atrio-ventricular delay optimization in heart block patients,” World J Cardiol 2015; 26:801-807
+
+Waggoner AD, de las Fuentes L, Davila-Roman VG. “Doppler echocardiographic methods for optimization of the atrioventricular delay during cardiac resynchronization therapy,” Echocardiography 2008; 25:1047-1055
+
+Wang JJ, Wang PW, Liu CP, et al. “Evaluation of changes in cardiac output from the electrical impedance waveform in the forearm,” Physiol Meas 2007; 28:989-999
+
+Wang L., “Cardiac resynchronization therapy in congestive heart failure - The state of the art and future perspectives,” Exp Clin Cardiol 2003; 7:212-215
+
+Wang L., and R. Patterson, “Multiple sources of the impedance cardiogram based on 3-D finite difference human thorax models,” IEEE Trans. Biomed. Eng., vol. 42, pp. 141-148. Feb. 1995.
+
+Whinnett ZI, Davies JE, Wilson K, et al., “Determination of optimal atrioventricular delay for cardiac resynchronization using acute non-invasive blood pressure,”  Europace 2006; 8:358-366
