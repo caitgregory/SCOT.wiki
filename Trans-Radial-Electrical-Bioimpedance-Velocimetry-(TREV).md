@@ -43,7 +43,7 @@ We can use the acceleration curve to tag several time points. The first flag in 
 
 ![image](https://user-images.githubusercontent.com/39175662/225705160-c05b9c13-c20d-4b3b-bbde-06e386d7594c.png)
 
-**Contractility - Example 1: What happens with exercise?**
+####Contractility - Example 1: What happens with exercise?####
 
 Immediately after exercising we would predict increased heart rate and contractility due to increased sympathetic drive. In this example, the participant was recorded at rest and after riding a stationary bicycle.
 
@@ -54,6 +54,6 @@ _After exercise:_
 ![image](https://user-images.githubusercontent.com/39175662/225742794-550ab827-4a4e-481b-8019-6e8d5f4b76a4.png)
 Heart rate has increased from 65.1 to 96.9 BPM (48%). Contractility (measured from the jerk) increased from to 9.75 to 18.92 ohms/sec^3 (94%). There is also a shortening of the SFT (38%).
 
-**Contractility - Example 2: The Cold Pressor Test**
+####Contractility - Example 2: The Cold Pressor Test####
 
 TREV Strip Electrode Array was placed on the left arm of a participant. The right arm was repeatedly inserted into an ice bath.  By visual inspection alone it is possible to observe considerable beat by beat increases in Left Ventricular Contractility (channel 10) and Acceleration (channel 9) after right arm is inserted into water/ice bath.
