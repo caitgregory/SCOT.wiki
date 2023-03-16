@@ -103,3 +103,16 @@ Note the changes in value of ACI before and after exercise (channel 47).  Prior 
 **4. The stroke distance.** Integrating once more, we get an estimate (in ohms) of distance (Dis, channel 10). The height (SD or stroke distance) corresponds to relative stroke volume. (See next section for derivations).
 
 ![image](https://user-images.githubusercontent.com/39175662/225759636-a63e0465-3811-45e1-82bf-6237055a8679.png)
+
+### Stroke Volume – Example: Exercise
+
+Using the same measurements from the exercise  data shown previously:
+
+_Before exercise:_
+![image](https://user-images.githubusercontent.com/39175662/225760132-9845cd46-86ea-4c38-98c4-54aefcb51c14.png)
+ 
+_After exercise:_
+![image](https://user-images.githubusercontent.com/39175662/225760209-df51c35f-43a2-4694-afd9-a0a382713323.png)
+
+
+The stroke distance SD increases from 0.00240 to 0.00296 Ohms (23%). This demonstrates that exercise increases contractility to a far greater degree (94% increase) than changes to stroke volume (23% increase) or SFT (38%)
