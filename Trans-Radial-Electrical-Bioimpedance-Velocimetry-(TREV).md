@@ -64,5 +64,6 @@ TREV Strip Electrode Array was placed on the left arm of a participant. The righ
 
 A PVC is a relatively common event where the heartbeat is initiated by fibers in the ventricles rather than by the sinoatrial node. PVCs may cause no symptoms or may be perceived as a "skipped beat" or felt as palpitations in the chest. Single beat PVCs do not usually pose a danger. Because the beat is out of rhythm with the normal filling time and atrial contraction, the isovolumic change in ventricular pressure is reduced, resulting in a reduced pressure wave. In case 1, note the near absence of an Acceleration and Contractility wave and in case 2, channel 6 demonstrates an associated transient drop in blood pressure (BP) in addition to the absent acceleration wave.
 
-![image](https://user-images.githubusercontent.com/39175662/225745570-cf3996d0-d4ad-466f-a762-d18d7df262c2.png)
+![image](https://user-images.githubusercontent.com/39175662/225746230-8e77111a-1181-4b0d-ba69-164485320468.png)
+
 
