@@ -236,7 +236,7 @@ Because the arterial system is compliant and not made of rigid pipes, the relati
 Pressure P=F/A [Eq 1]  
 Where F = force and A = surface area = cm<sup>2</sup>
 
-Further,  F = mass x acceleration = ma = dv/dt in units g*cm/s<sup>2</sup> [Eq 2]
+Further,  F = mass x acceleration = ma = dv/dt in units g x cm/s<sup>2</sup> [Eq 2]
 
 Where the adynamic or static change in pressure ΔP = dF/dA [Eq 3]
 
@@ -246,4 +246,54 @@ During the isovolumic phase of cardiac contraction, dA = 0, is a constant; hence
 
 This quotient (Eq 5) represents the force of contraction of the myocardial muscle fibers accelerating against a bolus of non-compressible blood (F = ma).  During the isovolumic phase of LV systole, the internal surface area and volume of the LV does not change; A is thus a constant which is non-differentiable . Rearranging:
 
-LV*dP(t)/dt = (1/A)*
+LVxdP(t)/dt = (1/A)x(dF(t)/dt) [Eq 6]
+
+At the instant prior to opening of the aortic valve, dF(t)/dt is at maximum dF(t)/dt<sub>max</sub>, generating the maximum isovolumic rate of change of pressure during left ventricular systole
+
+LVxdP(t)/dt<sub>max</sub> = (1/A)x(dF(t)/dt<sub>max</sub>) [Eq 7]
+
+LV-dP/dt<sub>max</sub> is generated in the time domain of isovolumic contraction (IVCT, isovolumic contraction time). The onset of IVCT begins with closure of the mitral valve (MVC) and terminates at an instant prior to aortic valve opening (AVO) as shown in Figure 1. LV-dP(t)/d<sub>tmax</sub> and IVCT are equivalently reciprocal to each other. That is, the shorter of the IVCT inversely implies a greater magnitude of dP(t)/dt<sub>max</sub>. Thus, IVCT and dP(t)/dt<sub>max</sub> are inversely equivalent to one another with respect to LV contractility.
+
+**Influences of Preload and Afterload: **
+
+As an index of contractility, which implies insensitivity to preload and afterload, in actuality, dP(t)/dt<sub>max</sub> is moderately sensitive to preload, which by magnitude is the left ventricular diastolic volume (LVEDV). To compensate for this sensitivity, dP(t)/dt<sub>max</sub> must be divided by the LVEDV to yield a robust index of contractility. Even then, trivial sensitivity to preload exists. This measurement is highly invasive and difficult to measure in clinical practice. In contrast to the sensitivity of LV-dP(t)/dt<sub>max</sub> to preload, it is virtually insensitive to afterload, which causes the impediment to ventricular ejection. While several measurements of afterload have been proposed, it is now generally accepted that aortic end-systolic pressure fits the optimal description.  Inspection of the diagram (figure 2 and 3) of the left ventricular end-systolic pressure volume relationship, shows that the maximum slope intersects the left ventricular end-systolic pressure, which is equivalent in magnitude to aortic end-systolic pressure.
+
+**Determinants of Arterial dP(t)/dt-max**
+
+Unlike the ventricular internal surface area and ventricular volume in isovolumic systole, where dA = 0, and dV = 0, the change in the internal surface area of arterial vessels during ejection is a time-dependent, non-linear function of blood pressure. Differentiating the determinants of dP(t)/dt for arteries by parts implements the quotient rule. For dP(t)/dt of the arterial vessel walls, disregarding compliance change over distance from the LV yields the following:
+
+dP(t)<sub>art</sub>/dt = d(dF(t)/dA(t))/dt = (1/A)x(dF(t)/dt)-(F/A<sup>2</sup>)x(dA(t)/dt) [Eq 8]
+
+Clearly, radial artery dP/dt<sub>max</sub> will, at all times, be less than isovolumic LV-dP/dt<sub>max</sub>, due to the subtraction of the right hand side (rhs) of the differential. The magnitude of decrease is determined by the peripheral force applied to the vessel walls, as well as the continual tapering (narrowing) of the internal surface and cross-sectional area down the arterial tree. In conjunction with tapering of the distal arterial tree, the relative increase in thickness and reduction in intraluminal diameter causes progressive stiffness (elastance, ΔP/ΔV) of the distal vessels, namely the radial and ulnar arteries. The relative increase in thickness and reduction of the intraluminal internal surface and cross-sectional area can be represented by the ratio, h/r, where h = thickness and r = intraluminal radius. That is, functional stiffness, Ep is related to structural stiffness, Y, by the approximation, 
+
+E<sub>p</sub> ≈ Y x h/r [Eq 9]
+
+The structural stiffness Y is related to the thickness h, radius r and material composition of the vessel wall (more collagen, less elastin), which increases as the arteries progressively taper downstream. Upon onset of aortic blood flow, the thin-walled viscoelastic proximal aorta expands easily as compared to the stiffer non-elastic peripheral arteries, such as the radial artery. As blood is ejected into the proximal aorta, a portion of the stroke volume is stored radially as potential energy in the expanded (distended) lumen. Simultaneously, the residual stroke volume is ejected axially to the periphery. Expulsion of stored blood, representing potential energy, occurs, temporally, as ventricular pressure falls below aortic pressure during mid systolic ejection (fig. 1, fig. 4). Due to recoil of the proximal aorta, stored blood as potential energy is expelled as kinetic energy. The continuous forward flow of blood during systole and diastole is a function of two hemodynamic phenomena; 1) the axial flow of blood, which diminishes in mid- systole, and ceases with aortic valve closure and 2), simultaneous recoil unloading of the stored blood in the proximal aorta as aortic pressure exceeds ventricular pressure in mid systole. Thus, as forward axial blood flow during systole diminishes and then ceases, the stored blood is expelled from the distended aorta as kinetic energy. Flow out of the distended proximal aorta extends throughout diastole exhibiting mono-exponential pressure decay (fig. 4). This is the genesis of continuous, rather than pulsatile blood flow. A stiff, non-compliant proximal aorta, especially in the elderly, can be deduced when cannulating the radial artery and observing the flow out of the cannula. In the stiff proximal aorta, blood flow can be observed to have both a pulsatile (AC) and a continuous (DC) component. In this case there is no potential energy to be expelled as kinetic energy, therefore mono-exponential pressure decay in diastole has a very steep down-slope to end-diastole (fig. 5). In the case of a compliant proximal aorta, as axial flow diminishes before closure of the aortic valve, the potential energy stored is expelled as kinetic energy well into the end of diastole. In this case, the slope of the mono-exponential pressure decay is of lesser slope as compared to stiff arteries (fig. 5).
+
+![image](https://user-images.githubusercontent.com/39175662/225768778-cb68b8df-0134-4ee5-badf-9e298221986d.png)
+
+Figure 4
+
+Thus, in the young, compliant aorta, flow appears to be continuous and non-pulsatile. Thus, phenomenologically, the heart and arteries mimic and function similarly to a Windkessel. Physiologically, this is known as ventricular-arterial or ventricular-vascular coupling.
+
+![image](https://user-images.githubusercontent.com/39175662/225768879-4d8a164a-d001-48dd-984b-c482fce6be68.png)
+
+Figure 5
+
+Numerous studies have shown that the magnitude of isovolumic LV-dP(t)/dt<sub>max</sub> is, by magnitude, between two (2) to three (3) times greater than radial (R) artery (RA) dP(t)/dt<sub>max</sub> (i.e. RA-dP(t)/dt<sub>max</sub>.). This relationship holds over the full gamut of preload, afterload, and contractility changes. Inspection and interpretation of differential equation 7 shows that isovolumic LV-dP(t)/dt<sub>max</sub> is affected only by the maximum rate of change of force, dF(t)/dt<sub>max</sub>, whereas peripheral arterial dP(t)/dt<sub>max</sub> (i.e. RA-dP(t)/dt<sub>max</sub>) is affected by locally applied force (F), the rate of change of force (dF(t)/dt) to the radial artery, the change of internal surface area (dA(t)) and the rate of change of the cross-sectional and internal surface area of the radial artery (dA(t)/dt). Clearly, the reduction of force (F) and the rate of change of force (dF(t)/dt) in the radial artery during ejection are less than that of the left ventricle during isovolumic systole. Additionally, subtraction of the rhs of the differential of peripheral arteries further reduces RA-dP(t)/dt<sub>max</sub>. Inspection of the rhs of the differential can be interpreted as follows: dA(t)/dt<sub>max</sub> is of trivial consequence as a function of stiff arterial walls resisting change in radial artery internal and cross-sectional area A (i.e. dA→0). However, while the magnitude of force F applied to the radial arterial wall is somewhat diminished, by percentage, the internal surface area A decreases more than the reduction in force.     Therefore, the ratio of F/A2 in the RA is undoubtedly greater than F/A2 in the proximal aorta. This predicts that proximal aortic maximum dP(t)/dt would be greater than RA-dP(t)/dt<sub>max</sub>, which is true.  However, due to the much greater rate of change of proximal aortic dA(t)/dt<sub>max</sub>, versus the radial artery RA-dA(t)/dt<sub>max</sub>, this somewhat attenuates the difference. Thus, even if the maximum rate of change of force in the radial artery (RA-dF(t)/dt<sub>max</sub>) were equivalent to the maximum rate of change of force in the left ventricle during isovolumic systole (LV-dP(t)/dt<sub>max</sub>) (which it isn’t), the subtraction of the rhs of the differential would still render RA-dP/dt<sub>max</sub> less than LV-dP(t)/dt<sub>max</sub>. Recent studies have shown that, while diminished, in many clinical scenarios, relative change in RA-dP(t)/dt<sub>max</sub> is a valid surrogate for changes in isovolumic LV-dP(t)/dt<sub>max</sub>. It is interesting to note that, pulse pressure (ΔP, SBP-DBP) progressively increases as the arteries monotonically taper down the arterial tree. As force F decreases, A decreases by percentage even more. Thus, the ratio of ΔA/ΔF decreases as arterial vessels continue to taper down the arterial tree. It is interesting to note that, increased pulse pressure ΔP is associated with increased systolic pressure and decreased diastolic pressure. The magnitude of ΔP is important in the diagnosis and treatment of increased systemic arterial pressure (hypertension).
+Compliance of the Aorta and Peripheral Arteries
+
+Upon opening of the aortic valve, the blood bolus (SV) is accelerated into the systemic circulation, namely into the proximal aorta. Unlike the static volume of the ventricle in isovolumic systole, blood is accelerated axially toward peripheral arteries as well as radially against the internal surface area (A) of the proximal viscoelastic arterial walls over a segment S. Since the downstream arterial vessel walls are of increasing thickness h, and decreasing intra-luminal radius r, internal surface area A, and luminal volume, V, the quotient of the volume change ΔV at any pressure change ΔP at any time t, represents a static compliance, C<sub>art</sub>:
+
+C<sub>art</sub> = dA x S / dP = dV / dP [Eq 10]
+
+Due to the time-dependent nature of pressure-induced expansion and recoil, pulsatile blood flow in the proximal and peripheral arteries is a dynamic, time-dependent function. Therefore, dynamic compliance, dC(t)<sub>art</sub> is given as:
+
+dC(t)<sub>art</sub> = dV(t) / dP(t) [Eq 11]
+
+Thus, from this ratio, it can be deduced that, compliance in the proximal aorta is greater than compliance in the smaller, stiffer peripheral arteries during pressure deformation. Since the change in volume in the proximal aorta is greater than the radial artery (RA), and the pulse pressure lower in the proximal aorta versus that in the RA, the compliance change in the proximal aorta is greater than that of the compliance of the radial artery.  And due to the varying time-dependent compliance of the vessel walls over a systolic pressure pulse, the dynamical rate of change of compliance, dC(t)art/dt is given as:
+
+dC(t)<sub>art</sub>/dt = d(dV(t)/dP(t))/dt = 1/P x dV(t)/dt - V/P<sup>2</sup> x dP(t)/dt [Eq 12]
+
+
+
