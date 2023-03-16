@@ -74,3 +74,5 @@ _Case 2_
 ![image](https://user-images.githubusercontent.com/39175662/225747279-2e7a7e67-ed62-4e72-ae6f-1105b62d295e.png)
 
 PVC Occurrence Phenomenon 2
+
+### Acceleration*Contractility - Example 4: The impact of exercise on the Acceleration*Contractility Index.
