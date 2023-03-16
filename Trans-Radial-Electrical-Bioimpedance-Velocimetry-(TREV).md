@@ -127,3 +127,9 @@ _What happens with exercise?_
 ![image](https://user-images.githubusercontent.com/39175662/225760911-f55ca3da-d36d-48f5-aad5-4c3f9d3849d3.png)
 
 Exercise – Baseline and Recovery – Cardiac Output Indicator
+
+## IId. SYSTEMIC VASCULAR RESISTANCE
+If a real time blood pressure measurement is available, it is possible to estimate total systemic vascular resistance (SVR) AS BP/CO.
+
+## IIe. HEART RATE AND HEART RATE VARIABILITY
+Heart rate can be determined from the peaks of the acceleration time series, dZ/dt. From this, any number of techniques can be used to estimate heart rate variability.
