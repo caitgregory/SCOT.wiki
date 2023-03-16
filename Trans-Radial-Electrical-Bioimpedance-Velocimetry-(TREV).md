@@ -34,3 +34,5 @@ The following figure demonstrates the ECG wave in channel 1 (in mvolts) and Z(t)
 ![image](https://user-images.githubusercontent.com/39175662/225702086-e2c08cf7-7151-458e-9bb5-3c6b9bb6e30e.png)
 
 **2: Acceleration.** A key idea behind TREV is that a pressure wave related to cardiac stroke velocity at the opening of the aortic valve can lead to a rapid change in red blood cell orientation and drop in impedance in the forearm. To better characterize the rate of change in impedance, we take the derivative dZ/dt, which we will refer to as acceleration (Acc). The sign of Acc has been flipped to aid visualization in channel 4. (Increased Acc = Increased pressure wave).
+
+![image](https://user-images.githubusercontent.com/39175662/225704129-6adda263-e561-45d4-b0ca-f9806da22dbc.png)
