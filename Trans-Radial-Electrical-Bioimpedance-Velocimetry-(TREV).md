@@ -99,3 +99,7 @@ Note the changes in value of ACI before and after exercise (channel 47).  Prior 
 **3. The Velocity wave.** We take the absolute value of the Acc-Cor wave and integrate over the SFT interval. This is an estimate of the changes of velocity dZ(t)/dt over SFT (Vel in channel 9).
 
 ![image](https://user-images.githubusercontent.com/39175662/225759234-dfd093e4-91bc-49e1-ad0c-447b4a5fded6.png)
+
+**4. The stroke distance. Integrating once more, we get an estimate (in ohms) of distance (Dis, channel 10). The height (SD or stroke distance) corresponds to relative stroke volume. (See next section for derivations).
+
+![image](https://user-images.githubusercontent.com/39175662/225759636-a63e0465-3811-45e1-82bf-6237055a8679.png)
