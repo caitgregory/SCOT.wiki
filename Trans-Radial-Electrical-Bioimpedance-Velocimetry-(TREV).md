@@ -142,15 +142,15 @@ Equipment Setup: MP160WSW, AMI100D, NICO100D, ECG100D
 ![image](https://user-images.githubusercontent.com/39175662/225761837-7610115d-a38c-408c-b55f-19a72b00779f.png)
 
 ANALOG INPUTS
-CH1: Z (Velocity)
-CH2: dZ/dt (Acceleration)
-CH3: ECG
+* CH1: Z (Velocity)
+* CH2: dZ/dt (Acceleration)
+* CH3: ECG
 
 CALCULATION CHANNELS
-CH1 > CH40: Z (DC-15Hz)
-CH2 > CH41: Acceleration (0.5 - 15Hz)
-CH3 > CH42: ECG (0.1 - 35Hz)
-CH42 > CH43: ECG (50/60 Hz Notch)
+* CH1 > CH40: Z (DC-15Hz)
+* CH2 > CH41: Acceleration (0.5 - 15Hz)
+* CH3 > CH42: ECG (0.1 - 35Hz)
+* CH42 > CH43: ECG (50/60 Hz Notch)
 
 ## IIIb. The effect of electrode placement on TREV measurements
 
