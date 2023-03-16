@@ -232,3 +232,8 @@ Figure 3
 Because the arterial system is compliant and not made of rigid pipes, the relationship between changes of pressure distal to the aortic valve and left ventricular pressure are not 1:1. Here, we develop analytical methods for the assessment of Isovolumic Rate of Change of Left Ventricular Pressure (LV-dP(t)/dt), Ejection Rate of Change of Radial Artery Pressure (RA-dP(t)/dt), and Dynamic Compliance of the vasculature.
 
 **Derivation of LV-dP(t)/dt<sub>max</sub>**
+
+Pressure P=F/A [Eq 1]
+Where F = force and A = surface area = cm<sup>2</sup>
+
+Further,  F = mass x acceleration = ma = dv/dt in units g*cm/s<sup>2</sup> [Eq 2]
