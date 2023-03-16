@@ -75,3 +75,12 @@ _Case 2_
 
 PVC Occurrence Phenomenon 2
 
+### Acceleration*Contractility - Example 4: The impact of exercise on the Acceleration*Contractility Index. 
+An alternative measure of left ventricle contractility is the Acceleration*Contractility Index (ACI). ACI is defined as the cyclic Acceleration (channel 41) multiplied by the cyclic Contractility (channel 43).
+
+_Exercise example_
+![image](https://user-images.githubusercontent.com/39175662/225747584-c3fcdac1-91eb-4945-98fc-ba7187ded0d8.png)
+
+ACI: (Acceleration pk) X (Contractility pk) – Before and After Exercise
+
+Note the changes in value of ACI before and after exercise (channel 47).  Prior to exercise, in the preceding 60 second period, ACI averaged less than 0.10.  After exercise, in the subsequent 60 second period, ACI averaged above 0.30 and captures the recovery process. The speed of this recovery has been used to assess individual differences in stress resilience.
