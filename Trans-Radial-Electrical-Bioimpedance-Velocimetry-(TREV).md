@@ -1,9 +1,9 @@
 Primer by Don Bernstein, Alan Macy & Scott Grafton
 
-## Overview
+# Overview
 A bioimpedance technique known as Trans-Radial Electrical bioimpedance Velocimetry (TREV) measures impedance across the length of the forearm (Bernstein, 2009; Bernstein, Henry, Banet, & Dittrich, 2012). TREV obtains a pulsatile impedance signal arising from changes of blood velocity within the forearm arteries. TREV uses a, simple strip, four-electrode array on the forearm. It is easy to apply and, unlike transthoracic methods, is user-friendly.  The method was developed and patented by Don Bernstein MD.
 
-### Pros
+## Pros
 Unlike the complicated array of eight or more chest-worn electrodes and unwieldy electrode wires, the new bioimpedance method (TREV) features:
 -	Requires only 4 strip electrodes and wires
 -	Is “hands off” and, unlike Doppler/Echo devices, does not require a highly trained technician
@@ -13,20 +13,20 @@ Unlike the complicated array of eight or more chest-worn electrodes and unwieldy
 -	Signals are highly reproducible (excellent precision)
 -	Unlike transthoracic methods, determination of optimal atrioventricular and ventriculoventricular delays can be determined simultaneously with TREV Cardiac Output (CO), with no electrical cross-contamination. The forearm electrical stimulation to determine Stroke Volume does not interfere with pacemaker diagnostic and stimulating micro-voltages, as does the transthoracic array
 
-### Cons
+## Cons
 -	Cannot detect excess lung fluid, such as pulmonary edema in heart failure
 -	Inaccurate in the presence lower arm lymphedema (rare)
 -	Inaccurate in presence of upper extremity arterial obstruction (i.e. subclavian artery stenosis), especially in the elderly (7%) (rare in both arms).
 
-## I. Electrode placement and TREV measurement using Biopac equipment
+# I. Electrode placement and TREV measurement using Biopac equipment
 
 ![TREV1](https://user-images.githubusercontent.com/39175662/225456257-289f63a2-74d2-4089-b187-365e43670a0c.png)
 
-## II. Cardiac physiology measures obtained from TREV impedance signal
+# II. Cardiac physiology measures obtained from TREV impedance signal
 
 The following is a review of the TREV impedance signal and its transforms along with their physiologic interpretation. To aid in this interpretation, a variety of interventions are used as examples.
 
-### IIa. Cardiac contractility
+## IIa. Cardiac contractility
 **1: The impedance wave.** When blood flows through an artery, intraluminal red blood cells will tend to align with the flow to reduce resistance. This change in orientation will reduce electrical impedance measured parallel to the flow. The parallel orientations of the radial and ulnar arteries in the forearm are well suited for this measurement. 
 
 The following figure demonstrates the ECG wave in channel 1 (in mvolts) and Z(t) = impedance (in units of ohms/s) along the forearm in channel 2. Note that the convention in impedance cardiography is to use units Z = ohms per second. This departs from usage of Z in other branches of physics where Z is a static measure of impedance and expressed in units of ohms (Bernstein, Henry, Banet, & Dittrich, 2012). To aid in visualization, the data represents 10 heart beats averaged together. Notice how there is an abrupt drop in impedance shortly after the QRS complex of the ECG.
@@ -43,7 +43,7 @@ We can use the acceleration curve to tag several time points. The first flag in 
 
 ![image](https://user-images.githubusercontent.com/39175662/225705160-c05b9c13-c20d-4b3b-bbde-06e386d7594c.png)
 
-####Contractility - Example 1: What happens with exercise?####
+###Contractility - Example 1: What happens with exercise?###
 
 Immediately after exercising we would predict increased heart rate and contractility due to increased sympathetic drive. In this example, the participant was recorded at rest and after riding a stationary bicycle.
 
@@ -54,6 +54,6 @@ _After exercise:_
 ![image](https://user-images.githubusercontent.com/39175662/225742794-550ab827-4a4e-481b-8019-6e8d5f4b76a4.png)
 Heart rate has increased from 65.1 to 96.9 BPM (48%). Contractility (measured from the jerk) increased from to 9.75 to 18.92 ohms/sec^3 (94%). There is also a shortening of the SFT (38%).
 
-####Contractility - Example 2: The Cold Pressor Test####
+###Contractility - Example 2: The Cold Pressor Test###
 
 TREV Strip Electrode Array was placed on the left arm of a participant. The right arm was repeatedly inserted into an ice bath.  By visual inspection alone it is possible to observe considerable beat by beat increases in Left Ventricular Contractility (channel 10) and Acceleration (channel 9) after right arm is inserted into water/ice bath.
