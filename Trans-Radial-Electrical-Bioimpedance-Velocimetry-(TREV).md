@@ -124,3 +124,6 @@ The relative cardiac output can be estimated by multiplying mean stroke distance
 Using the same exercise data as before, the change of relative stroke distance (a proxy for stroke volume) can be seen in channel 7. While beat by beat cardiac output KCO can be readily measured (channel 10), it can also be averaged over a sliding window average. Channel 10 (mnKCO) shows averaging over 10 heart beats. Notice the obvious differences in Con, HR and KCO on a beat to beat time scale. 
 
 _What happens with exercise?_
+![image](https://user-images.githubusercontent.com/39175662/225760911-f55ca3da-d36d-48f5-aad5-4c3f9d3849d3.png)
+
+Exercise – Baseline and Recovery – Cardiac Output Indicator
