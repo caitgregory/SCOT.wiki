@@ -35,7 +35,7 @@ The following figure demonstrates the ECG wave in channel 1 (in mvolts) and Z(t)
 
 **2: Acceleration.** A key idea behind TREV is that a pressure wave related to cardiac stroke velocity at the opening of the aortic valve can lead to a rapid change in red blood cell orientation and drop in impedance in the forearm. To better characterize the rate of change in impedance, we take the derivative dZ/dt, which we will refer to as acceleration (Acc). The sign of Acc has been flipped to aid visualization in channel 4. (Increased Acc = Increased pressure wave).
 
-![image](https://user-images.githubusercontent.com/39175662/225704129-6adda263-e561-45d4-b0ca-f9806da22dbc.png)
+![image](https://user-images.githubusercontent.com/39175662/225705781-d5d97ef5-c0fa-438f-a4a8-5dfcbfe3da00.png)
 
 We can use the acceleration curve to tag several time points. The first flag in the figure above is the initiation of the pressure wave that reaches the arteries in the arm and influences red blood cell orientation and impedance. The second flag corresponds to the time when a change in stroke velocity is at a maximum: dZ(t)/dt-max. We can use the second time point to synchronize multiple heart beats rather than the R peak of the ECG. The third flag is when impedance has returned to baseline (the end of the pressure or flow change). The duration from the first to the third time point defines the systolic flow time (SFT), analogous to LVET.
 
