@@ -50,3 +50,6 @@ Immediately after exercising we would predict increased heart rate and contracti
 _Before exercise:_
 ![image](https://user-images.githubusercontent.com/39175662/225705160-c05b9c13-c20d-4b3b-bbde-06e386d7594c.png)
 
+_After exercise:_
+![image](https://user-images.githubusercontent.com/39175662/225742794-550ab827-4a4e-481b-8019-6e8d5f4b76a4.png)
+
