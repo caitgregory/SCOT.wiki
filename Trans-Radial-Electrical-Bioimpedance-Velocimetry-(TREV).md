@@ -210,7 +210,7 @@ The low frequency variation of impedance due to respiration can be observed in t
 
 Figure 1 relates the ECG, ventricular valve state and pressure within the aorta atria and ventricle over time.  The isovolumetric contraction time (IVCT) extends from mitral valve closure to aortic valve opening. As compared to the IVCT, the pre-ejection period (PEP) that is obtained by transthoracic impedance cardiography extends from the onset of the Q wave of the ECG of aortic valve opening. The increase of the time interval for PEP is due to the electromechanical delay (EMD). Note that in mid systole, aortic pressure exceeds left ventricular pressure.
 
-![image]https://user-images.githubusercontent.com/39175662/225763863-78f7b5b5-d562-48b4-9834-268b219bb408.png)
+![image](https://user-images.githubusercontent.com/39175662/225763863-78f7b5b5-d562-48b4-9834-268b219bb408.png)
 
 Figure 1
 
@@ -231,5 +231,4 @@ Figure 3
 # V. Principal Equations 
 Because the arterial system is compliant and not made of rigid pipes, the relationship between changes of pressure distal to the aortic valve and left ventricular pressure are not 1:1. Here, we develop analytical methods for the assessment of Isovolumic Rate of Change of Left Ventricular Pressure (LV-dP(t)/dt), Ejection Rate of Change of Radial Artery Pressure (RA-dP(t)/dt), and Dynamic Compliance of the vasculature.
 
-
-
+**Derivation of LV-dP(t)/dt<sub>max</sub>**
