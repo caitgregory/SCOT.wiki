@@ -114,5 +114,13 @@ _Before exercise:_
 _After exercise:_
 ![image](https://user-images.githubusercontent.com/39175662/225760209-df51c35f-43a2-4694-afd9-a0a382713323.png)
 
-
 The stroke distance SD increases from 0.00240 to 0.00296 Ohms (23%). This demonstrates that exercise increases contractility to a far greater degree (94% increase) than changes to stroke volume (23% increase) or SFT (38%)
+
+## IIc. CARDIAC OUTPUT
+
+The relative cardiac output can be estimated by multiplying mean stroke distance (SD) x heart rate. This is in units of Ohms*BPM and labelled KCO.
+
+### Cardiac Output – Example: Exercise
+Using the same exercise data as before, the change of relative stroke distance (a proxy for stroke volume) can be seen in channel 7. While beat by beat cardiac output KCO can be readily measured (channel 10), it can also be averaged over a sliding window average. Channel 10 (mnKCO) shows averaging over 10 heart beats. Notice the obvious differences in Con, HR and KCO on a beat to beat time scale. 
+
+_What happens with exercise?_
