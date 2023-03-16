@@ -157,6 +157,7 @@ CALCULATION CHANNELS
 The following plots illustrate basic effects of inter-electrode distances along the forearm, collected in the same participant using theBioPac NICO100D.  All plots are 10 beat averages.
 
 ![image](https://user-images.githubusercontent.com/39175662/225762383-f3900b7e-d061-4fff-aea0-2f321e252f33.png)
+
 TREV Supine Measure **(15 cm Voltage Electrode Spacing)**
 
 ![image](https://user-images.githubusercontent.com/39175662/225762489-fdbbb619-6686-471d-a8a0-f8c56887d1d4.png)
@@ -164,6 +165,7 @@ TREV Supine Measure **(15 cm Voltage Electrode Spacing)**
 TREV Supine Measure **(14 cm Voltage Electrode Spacing)**
 
 ![image](https://user-images.githubusercontent.com/39175662/225762522-4e6ba0d6-abbe-4f3f-ac64-1379992948f6.png)
+
 TREV Supine Measure **(7cm Voltage Electrode Spacing)**
 
 Note that the inner electrode spacing affects the value of the base impedance Z0(TREV).  As the spacing reduces, the base impedance drops.  Also, the Distance (SD) waveform varies in relation to the base impedance (Zo).  As base impedance drops, so do the measured SD values. Thus, interpretation of TREV cardiac measures should be based on individual subject specific variance.
@@ -177,9 +179,9 @@ In the above case: W(kg) = 100kg, SV (transthoracic) = 100 ml
 
 K2 (TREV) varies between 7 and 12 depending on the inner electrode locations on the forearm, assuming SD is registered in milli-ohms.  K2(TREV) has units of ml/kg
 
-15cm spacing:  (11.61/91.96) = 1/K2(TREV) -> K2(TREV) = 7.9
-14cm spacing:  (11.14/84.49) = 1/K2(TREV) -> K2(TREV) = 7.5
-7.5cm spacing:  (4.66/46.58) = 1/K2(TREV) -> K2(TREV) = 10
+* 15cm spacing:  (11.61/91.96) = 1/K2(TREV) -> K2(TREV) = 7.9
+* 14cm spacing:  (11.14/84.49) = 1/K2(TREV) -> K2(TREV) = 7.5
+* 7.5cm spacing:  (4.66/46.58) = 1/K2(TREV) -> K2(TREV) = 10
 
 Relationship of Transthoracic stroke volume, TREV-contractility and Z0(TREV)
 
@@ -190,6 +192,6 @@ K1 (TREV)  varies between 25 and 35 depending on the inner electrode locations o
 
 In the above case: W(kg) = 100kg, SV (transthoracic) = 100 ml
 
-15cm spacing:  sqrt(1.532/91.96)*0.262 = 1/K1(TREV) -> K1(TREV) = 29.6
-14cm spacing:  sqrt(1.135/84.49)*0.287 = 1/K1(TREV) -> K1(TREV) = 30.1
-7.5cm spacing: sqrt(0.869/46.58)*0.209 = 1/K1(TREV) -> K1(TREV) = 35.0
+* 15cm spacing:  sqrt(1.532/91.96)*0.262 = 1/K1(TREV) -> K1(TREV) = 29.6
+* 14cm spacing:  sqrt(1.135/84.49)*0.287 = 1/K1(TREV) -> K1(TREV) = 30.1
+* 7.5cm spacing: sqrt(0.869/46.58)*0.209 = 1/K1(TREV) -> K1(TREV) = 35.0
