@@ -195,3 +195,11 @@ In the above case: W(kg) = 100kg, SV (transthoracic) = 100 ml
 * 15cm spacing:  sqrt(1.532/91.96)*0.262 = 1/K1(TREV) -> K1(TREV) = 29.6
 * 14cm spacing:  sqrt(1.135/84.49)*0.287 = 1/K1(TREV) -> K1(TREV) = 30.1
 * 7.5cm spacing: sqrt(0.869/46.58)*0.209 = 1/K1(TREV) -> K1(TREV) = 35.0
+
+## IIId. Averaging
+
+When performing beat averages, if the ECG is used as synchronization reference, then the magnitude of Contractility, Acceleration, Velocity and Distance will be reduced as a consequence of varying time delays between the R–wave to TREV measurement site.  Time delays vary because of changes in vascular resistance, compliance and blood pressure.  To preserve data integrity during averaging, employ the peak value of the Acceleration waveform as the synchronization reference.
+
+## IIIe. Ventilation Baseline Corrections
+
+The low frequency variation of impedance due to respiration can be observed in the following plot. This can be removed by a variety of techniques including high pass filtering, baseline correction after smoothing or if an independent measure of respiration is available, residualization with a general linear model.
