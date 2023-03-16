@@ -42,3 +42,11 @@ We can use the acceleration curve to tag several time points. The first flag in 
 **3: Contractility.** We can also take the derivative of acceleration (known in engineering as the jerk) to define when peak acceleration occurs dZ2(t)/dt2 in units of Ohms/sec^3 as shown in channel 3. This can be interpreted as the strength with which the acceleration is generated. Since this is occurring at the moment the valve is opening, it will be determined mainly by the magnitude of intraventricular pressure that was generated during isovolumic systolic contraction. That is, the jerk is an excellent index of left ventricle contractility (Con). In the derivation sections to follow, it can be shown that this relative estimate of contractility is uninfluenced by vascular compliance, arterial flow effects etc. Notice how the height of the Con wave can be used as the measure of contractility.
 
 ![image](https://user-images.githubusercontent.com/39175662/225705160-c05b9c13-c20d-4b3b-bbde-06e386d7594c.png)
+
+**Contractility - Example 1: What happens with exercise?**
+
+Immediately after exercising we would predict increased heart rate and contractility due to increased sympathetic drive. In this example, the participant was recorded at rest and after riding a stationary bicycle.
+
+_Before exercise:_
+![image](https://user-images.githubusercontent.com/39175662/225705160-c05b9c13-c20d-4b3b-bbde-06e386d7594c.png)
+
