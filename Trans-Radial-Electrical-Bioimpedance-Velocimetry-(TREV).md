@@ -31,4 +31,7 @@ The following is a review of the TREV impedance signal and its transforms along 
 
 The following figure demonstrates the ECG wave in channel 1 (in mvolts) and Z(t) = impedance (in units of ohms/s) along the forearm in channel 2. Note that the convention in impedance cardiography is to use units Z = ohms per second. This departs from usage of Z in other branches of physics where Z is a static measure of impedance and expressed in units of ohms (Bernstein, Henry, Banet, & Dittrich, 2012). To aid in visualization, the data represents 10 heart beats averaged together. Notice how there is an abrupt drop in impedance shortly after the QRS complex of the ECG.
 
+![image](https://user-images.githubusercontent.com/39175662/225702086-e2c08cf7-7151-458e-9bb5-3c6b9bb6e30e.png)
+
+
 
