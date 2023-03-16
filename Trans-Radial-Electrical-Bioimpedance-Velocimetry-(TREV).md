@@ -96,4 +96,4 @@ Note the changes in value of ACI before and after exercise (channel 47).  Prior 
 
 ![image](https://user-images.githubusercontent.com/39175662/225758871-55bba4c4-d2a4-4fb6-8dce-bbb4382a6a1d.png)
 
-3. The Velocity wave. We take the absolute value of the Acc-Cor wave and integrate over the SFT interval. This is an estimate of the changes of velocity dZ(t)/dt over SFT (Vel in channel 9).
+**3. The Velocity wave.** We take the absolute value of the Acc-Cor wave and integrate over the SFT interval. This is an estimate of the changes of velocity dZ(t)/dt over SFT (Vel in channel 9).
