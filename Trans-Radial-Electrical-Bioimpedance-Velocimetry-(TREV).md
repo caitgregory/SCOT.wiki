@@ -116,7 +116,7 @@ _After exercise:_
 
 The stroke distance SD increases from 0.00240 to 0.00296 Ohms (23%). This demonstrates that exercise increases contractility to a far greater degree (94% increase) than changes to stroke volume (23% increase) or SFT (38%)
 
-## IIc. CARDIAC OUTPUT
+## IIc. Cardiac Output
 
 The relative cardiac output can be estimated by multiplying mean stroke distance (SD) x heart rate. This is in units of Ohms*BPM and labelled KCO.
 
@@ -128,8 +128,8 @@ _What happens with exercise?_
 
 Exercise – Baseline and Recovery – Cardiac Output Indicator
 
-## IId. SYSTEMIC VASCULAR RESISTANCE
+## IId. Systemic Vascular Resistance
 If a real time blood pressure measurement is available, it is possible to estimate total systemic vascular resistance (SVR) AS BP/CO.
 
-## IIe. HEART RATE AND HEART RATE VARIABILITY
+## IIe. Heart Rate and Heart Rate Variability
 Heart rate can be determined from the peaks of the acceleration time series, dZ/dt. From this, any number of techniques can be used to estimate heart rate variability.
