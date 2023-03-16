@@ -86,4 +86,6 @@ ACI: (Acceleration pk) x (Contractility pk) - before and after exercise
 
 Note the changes in value of ACI before and after exercise (channel 47).  Prior to exercise, in the preceding 60 second period, ACI averaged less than 0.10.  After exercise, in the subsequent 60 second period, ACI averaged above 0.30 and captures the recovery process. The speed of this recovery has been used to assess individual differences in stress resilience.
 
+## IIb. STROKE VOLUME
 
+**1: Using Acc to get stroke volume.** The time from the first to third time flag (SFT) in the dZ(t)/dt2 curve, i.e., the acceleration (Acc) wave form (channel 4), corresponds to the time from opening to closing of the aortic valve. If we take the absolute value of the (Acc) and integrate between time points 1 and 3 (the SFT interval) we can estimate the relative stroke volume. 
