@@ -52,6 +52,7 @@ _Before exercise:_
 
 _After exercise:_
 ![image](https://user-images.githubusercontent.com/39175662/225742794-550ab827-4a4e-481b-8019-6e8d5f4b76a4.png)
+
 Heart rate has increased from 65.1 to 96.9 BPM (48%). Contractility (measured from the jerk) increased from to 9.75 to 18.92 ohms/sec^3 (94%). There is also a shortening of the SFT (38%).
 
 ### Contractility - Example 2: The Cold Pressor Test
@@ -67,4 +68,10 @@ A PVC is a relatively common event where the heartbeat is initiated by fibers in
 _Case 1_
 ![image](https://user-images.githubusercontent.com/39175662/225746230-8e77111a-1181-4b0d-ba69-164485320468.png)
 
-Test Test Test PVC Occurrence Phenomenon 1
+PVC Occurrence Phenomenon 1
+
+_Case 2_
+![image](https://user-images.githubusercontent.com/39175662/225747279-2e7a7e67-ed62-4e72-ae6f-1105b62d295e.png)
+
+PVC Occurrence Phenomenon 2
+
