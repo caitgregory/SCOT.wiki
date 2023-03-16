@@ -179,9 +179,9 @@ In the above case: W(kg) = 100kg, SV (transthoracic) = 100 ml
 
 K2 (TREV) varies between 7 and 12 depending on the inner electrode locations on the forearm, assuming SD is registered in milli-ohms.  K2(TREV) has units of ml/kg
 
-* 15cm spacing:  (11.61/91.96) = 1/K2(TREV) -> K2(TREV) = 7.9
-* 14cm spacing:  (11.14/84.49) = 1/K2(TREV) -> K2(TREV) = 7.5
-* 7.5cm spacing:  (4.66/46.58) = 1/K2(TREV) -> K2(TREV) = 10
+* 15cm spacing:  (11.61/91.96) = 1/K2(TREV) → K2(TREV) = 7.9
+* 14cm spacing:  (11.14/84.49) = 1/K2(TREV) → K2(TREV) = 7.5
+* 7.5cm spacing:  (4.66/46.58) = 1/K2(TREV) → K2(TREV) = 10
 
 Relationship of Transthoracic stroke volume, TREV-contractility and Z0(TREV)
 
@@ -192,9 +192,9 @@ K1 (TREV)  varies between 25 and 35 depending on the inner electrode locations o
 
 In the above case: W(kg) = 100kg, SV (transthoracic) = 100 ml
 
-* 15cm spacing:  sqrt(1.532/91.96)*0.262 = 1/K1(TREV) -> K1(TREV) = 29.6
-* 14cm spacing:  sqrt(1.135/84.49)*0.287 = 1/K1(TREV) -> K1(TREV) = 30.1
-* 7.5cm spacing: sqrt(0.869/46.58)*0.209 = 1/K1(TREV) -> K1(TREV) = 35.0
+* 15cm spacing:  sqrt(1.532/91.96)*0.262 = 1/K1(TREV) → K1(TREV) = 29.6
+* 14cm spacing:  sqrt(1.135/84.49)*0.287 = 1/K1(TREV) → K1(TREV) = 30.1
+* 7.5cm spacing: sqrt(0.869/46.58)*0.209 = 1/K1(TREV) → K1(TREV) = 35.0
 
 ## IIId. Averaging
 
@@ -295,5 +295,33 @@ Thus, from this ratio, it can be deduced that, compliance in the proximal aorta 
 
 dC(t)<sub>art</sub>/dt = d(dV(t)/dP(t))/dt = 1/P x dV(t)/dt - V/P<sup>2</sup> x dP(t)/dt [Eq 12]
 
+Similar to the change of compliance, which is a non-linear pressure dependent function, the rate of change of compliance is a much greater non-linear function of the rate of change of blood pressure.  
+Reiterating, for dP(t)/dt of the arterial vessel walls, disregarding 
+compliance changes:
 
+dP(t)<sub>art</sub>/dt = d(dF(t)/dA(t))/dt = 1/A x dF(t)/dt - F/A<sup>2</sup> x dA(t)/dt [Eq 13]
+
+As concerns the magnitude of the rate of change of compliance dC(t)/dt of the proximal aorta versus the peripheral arteries, such as the radial artery (RA), it is quite apparent that, since the magnitude and rate of expansion of the proximal aorta is much greater than the RA, the rate of change of volume of the proximal aorta is, by many magnitudes, greater than the RA (RA-dV(t)/dt→0). Thus, for the proximal aorta, the left hand side (lhs) of the differential of eq 13 would be much greater than the rhs. Additionally, and referring to Eq 12, since the volume V of the radial artery is much less than that in the proximal aorta, and the pressure P being larger, the ratio of V/P2 of the RA is much less than that of the proximal aorta. While dP(t)/dt<sub>max</sub> of the proximal aorta is perhaps twice to three times the magnitude of the radial artery, the net reduction of RA compliance and rate of change of compliance is, by magnitude, much less than the highly compliant proximal aorta.
+
+Thus, if compliance C is multiplied by pulse pressure (ΔP), the result is stroke volume (SV), That is:
+
+SV = ΔV = C x ΔP = mL = Volume [Eq 14]
+
+It follows that the rate of change of volume dV(t)/dt would be compliance C multiplied by dP(t)/dt.
+ 
+Thus:
+
+dV(t)/dt = C x dP(t)/dt = mL/s = Flow [Eq 15]
+
+It follows that, acceleration of blood flow is given as:
+
+d<sup>2</sup>V(t)/dt<sup>2</sup> = dC(t)/dt x dP(t)/dt = mL / s<sup>2</sup> = Acceleration [Eq 16]
+
+which is the product of two differentials. The components of the differentials are given as follows:
+
+d<sup>2</sup>V(t)/dt<sup>2</sup> = d(dV(t)/dP(t))/dt x d(dF(t)/dA(t))/dt = Acceleration [Eq 17]
+
+Rearranging and simplifying the variables of dC(t)/dt x dP(t)/dt yields:
+
+d<sup>2</sup>V(t)/dt<sup>2</sup> = (cm<sup>3</sup>⋅cm⋅s<sup>2</sup> / g)/s x (g⋅cm)/s<sup>2</sup>⋅cm<sup>2</sup>)/s = mL / s<sup>2</sup> = Acceleration [Eq 18]
 
