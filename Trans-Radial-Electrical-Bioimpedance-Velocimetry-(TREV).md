@@ -203,3 +203,33 @@ When performing beat averages, if the ECG is used as synchronization reference, 
 ## IIIe. Ventilation Baseline Corrections
 
 The low frequency variation of impedance due to respiration can be observed in the following plot. This can be removed by a variety of techniques including high pass filtering, baseline correction after smoothing or if an independent measure of respiration is available, residualization with a general linear model.
+
+![image](https://user-images.githubusercontent.com/39175662/225763781-ce082735-81cb-4a01-8bed-98e3c70ec9af.png)
+
+# IV. End-Systolic and End-Diastolic Pressure-Volume Relationship
+
+Figure 1 relates the ECG, ventricular valve state and pressure within the aorta atria and ventricle over time.  The isovolumetric contraction time (IVCT) extends from mitral valve closure to aortic valve opening. As compared to the IVCT, the pre-ejection period (PEP) that is obtained by transthoracic impedance cardiography extends from the onset of the Q wave of the ECG of aortic valve opening. The increase of the time interval for PEP is due to the electromechanical delay (EMD). Note that in mid systole, aortic pressure exceeds left ventricular pressure.
+
+![image]https://user-images.githubusercontent.com/39175662/225763863-78f7b5b5-d562-48b4-9834-268b219bb408.png)
+
+Figure 1
+
+Figure 2 replots the relationships between pressure and volume in a state space representation. Notice how intraventricular pressure rapidly increases during isovolumitric contraction.
+
+![image](https://user-images.githubusercontent.com/39175662/225763976-5b510cbf-e84b-425f-b249-35c101581783.png)
+
+Figure 2
+
+Note how the temporal landmarks on the physiologic hemodynamic diagram on the left (fig. 3) parallel the fiducial landmarks on the pressure-volume loop on the right. The steeper the slope intersecting end-systolic pressure, the lower the left ventricular end-systolic volume. The smaller the LV end-systolic volume implies a large ejection fraction.  Since the end-systolic pressure is close in magnitude to mean arterial blood pressure (MAP), an approximation of afterload can be deduced therefrom.
+
+![image](https://user-images.githubusercontent.com/39175662/225764045-d7218980-84eb-4012-8bed-8a4279d7d4dc.png)
+
+Figure 3
+
+**Relationship to TREV:** The 2nd time-derivative, d^2Z(t)/dt^2 max (ohm/s^3) is an index of Contractility. This Contractility Index occurs at the instant of aortic valve opening, before any volume changes occur. In essence, this Contractility Index is the ohmic image of isovolumic dP(t)/dt max and the rate of change of dP(t)/dt max, which is, d^2P(t)/dt^2 max.   This Contractility Index is a valid alternative to historical isovolumic contractility indexes.
+
+# V. Principal Equations 
+Because the arterial system is compliant and not made of rigid pipes, the relationship between changes of pressure distal to the aortic valve and left ventricular pressure are not 1:1. Here, we develop analytical methods for the assessment of Isovolumic Rate of Change of Left Ventricular Pressure (LV-dP(t)/dt), Ejection Rate of Change of Radial Artery Pressure (RA-dP(t)/dt), and Dynamic Compliance of the vasculature.
+
+
+
