@@ -81,7 +81,9 @@ An alternative measure of left ventricle contractility is the Acceleration x Con
 
 ![image](https://user-images.githubusercontent.com/39175662/225748875-cf5fefb6-f97f-4239-8894-bbe929bde510.png)
 
+_Exercise example_
 ACI: (Acceleration pk) x (Contractility pk) - before and after exercise
 
 Note the changes in value of ACI before and after exercise (channel 47).  Prior to exercise, in the preceding 60 second period, ACI averaged less than 0.10.  After exercise, in the subsequent 60 second period, ACI averaged above 0.30 and captures the recovery process. The speed of this recovery has been used to assess individual differences in stress resilience.
- 
+
+
