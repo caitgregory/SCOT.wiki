@@ -90,3 +90,4 @@ Note the changes in value of ACI before and after exercise (channel 47).  Prior 
 
 **1: Using Acc to get stroke volume.** The time from the first to third time flag (SFT) in the dZ(t)/dt2 curve, i.e., the acceleration (Acc) wave form (channel 4), corresponds to the time from opening to closing of the aortic valve. If we take the absolute value of the (Acc) and integrate between time points 1 and 3 (the SFT interval) we can estimate the relative stroke volume. 
 
+![image](https://user-images.githubusercontent.com/39175662/225758639-7ebf677b-4576-4b1f-a655-e8d616caa667.png)
