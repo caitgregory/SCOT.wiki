@@ -47,10 +47,10 @@ We can use the acceleration curve to tag several time points. The first flag in 
 
 Immediately after exercising we would predict increased heart rate and contractility due to increased sympathetic drive. In this example, the participant was recorded at rest and after riding a stationary bicycle.
 
-_Before exercise:_
+_Before exercise:_  
 ![image](https://user-images.githubusercontent.com/39175662/226065458-0c184abd-a28e-4e52-8c9d-ac472498be65.png)
 
-_After exercise:_
+_After exercise:_  
 ![image](https://user-images.githubusercontent.com/39175662/225742794-550ab827-4a4e-481b-8019-6e8d5f4b76a4.png)
 
 Heart rate has increased from 65.1 to 96.9 BPM (48%). Contractility (measured from the jerk) increased from to 9.75 to 18.92 ohms/sec<sup>3</sup> (94%). There is also a shortening of the SFT (38%).
@@ -156,16 +156,13 @@ CALCULATION CHANNELS
 
 The following plots illustrate basic effects of inter-electrode distances along the forearm, collected in the same participant using theBioPac NICO100D.  All plots are 10 beat averages.
 
-![image](https://user-images.githubusercontent.com/39175662/225762383-f3900b7e-d061-4fff-aea0-2f321e252f33.png)
-
+![image](https://user-images.githubusercontent.com/39175662/225762383-f3900b7e-d061-4fff-aea0-2f321e252f33.png)  
 TREV Supine Measure **(15 cm Voltage Electrode Spacing)**
 
-![image](https://user-images.githubusercontent.com/39175662/225762489-fdbbb619-6686-471d-a8a0-f8c56887d1d4.png)
-
+![image](https://user-images.githubusercontent.com/39175662/225762489-fdbbb619-6686-471d-a8a0-f8c56887d1d4.png)  
 TREV Supine Measure **(14 cm Voltage Electrode Spacing)**
 
-![image](https://user-images.githubusercontent.com/39175662/225762522-4e6ba0d6-abbe-4f3f-ac64-1379992948f6.png)
-
+![image](https://user-images.githubusercontent.com/39175662/225762522-4e6ba0d6-abbe-4f3f-ac64-1379992948f6.png)  
 TREV Supine Measure **(7cm Voltage Electrode Spacing)**
 
 Note that the inner electrode spacing affects the value of the base impedance Z0(TREV).  As the spacing reduces, the base impedance drops.  Also, the Distance (SD) waveform varies in relation to the base impedance (Zo).  As base impedance drops, so do the measured SD values. Thus, interpretation of TREV cardiac measures should be based on individual subject specific variance.
@@ -210,20 +207,17 @@ The low frequency variation of impedance due to respiration can be observed in t
 
 Figure 1 relates the ECG, ventricular valve state and pressure within the aorta atria and ventricle over time.  The isovolumetric contraction time (IVCT) extends from mitral valve closure to aortic valve opening. As compared to the IVCT, the pre-ejection period (PEP) that is obtained by transthoracic impedance cardiography extends from the onset of the Q wave of the ECG of aortic valve opening. The increase of the time interval for PEP is due to the electromechanical delay (EMD). Note that in mid systole, aortic pressure exceeds left ventricular pressure.
 
-![image](https://user-images.githubusercontent.com/39175662/225763863-78f7b5b5-d562-48b4-9834-268b219bb408.png)
-
+![image](https://user-images.githubusercontent.com/39175662/225763863-78f7b5b5-d562-48b4-9834-268b219bb408.png)  
 Figure 1
 
 Figure 2 replots the relationships between pressure and volume in a state space representation. Notice how intraventricular pressure rapidly increases during isovolumitric contraction.
 
-![image](https://user-images.githubusercontent.com/39175662/225763976-5b510cbf-e84b-425f-b249-35c101581783.png)
-
+![image](https://user-images.githubusercontent.com/39175662/225763976-5b510cbf-e84b-425f-b249-35c101581783.png)  
 Figure 2
 
 Note how the temporal landmarks on the physiologic hemodynamic diagram on the left (fig. 3) parallel the fiducial landmarks on the pressure-volume loop on the right. The steeper the slope intersecting end-systolic pressure, the lower the left ventricular end-systolic volume. The smaller the LV end-systolic volume implies a large ejection fraction.  Since the end-systolic pressure is close in magnitude to mean arterial blood pressure (MAP), an approximation of afterload can be deduced therefrom.
 
-![image](https://user-images.githubusercontent.com/39175662/225764045-d7218980-84eb-4012-8bed-8a4279d7d4dc.png)
-
+![image](https://user-images.githubusercontent.com/39175662/225764045-d7218980-84eb-4012-8bed-8a4279d7d4dc.png)  
 Figure 3
 
 **Relationship to TREV:** The 2nd time-derivative, d<sup>2</sup>Z(t)/dt<sup>2</sup> max (ohm/s<sup>3</sup>) is an index of Contractility. This Contractility Index occurs at the instant of aortic valve opening, before any volume changes occur. In essence, this Contractility Index is the ohmic image of isovolumic dP(t)/dt max and the rate of change of dP(t)/dt max, which is, d<sup>2</sup>P(t)/dt<sup>2</sup> max.   This Contractility Index is a valid alternative to historical isovolumic contractility indexes.
@@ -270,14 +264,12 @@ E<sub>p</sub> ≈ Y x h/r [Eq 9]
 
 The structural stiffness Y is related to the thickness h, radius r and material composition of the vessel wall (more collagen, less elastin), which increases as the arteries progressively taper downstream. Upon onset of aortic blood flow, the thin-walled viscoelastic proximal aorta expands easily as compared to the stiffer non-elastic peripheral arteries, such as the radial artery. As blood is ejected into the proximal aorta, a portion of the stroke volume is stored radially as potential energy in the expanded (distended) lumen. Simultaneously, the residual stroke volume is ejected axially to the periphery. Expulsion of stored blood, representing potential energy, occurs, temporally, as ventricular pressure falls below aortic pressure during mid systolic ejection (fig. 1, fig. 4). Due to recoil of the proximal aorta, stored blood as potential energy is expelled as kinetic energy. The continuous forward flow of blood during systole and diastole is a function of two hemodynamic phenomena; 1) the axial flow of blood, which diminishes in mid- systole, and ceases with aortic valve closure and 2), simultaneous recoil unloading of the stored blood in the proximal aorta as aortic pressure exceeds ventricular pressure in mid systole. Thus, as forward axial blood flow during systole diminishes and then ceases, the stored blood is expelled from the distended aorta as kinetic energy. Flow out of the distended proximal aorta extends throughout diastole exhibiting mono-exponential pressure decay (fig. 4). This is the genesis of continuous, rather than pulsatile blood flow. A stiff, non-compliant proximal aorta, especially in the elderly, can be deduced when cannulating the radial artery and observing the flow out of the cannula. In the stiff proximal aorta, blood flow can be observed to have both a pulsatile (AC) and a continuous (DC) component. In this case there is no potential energy to be expelled as kinetic energy, therefore mono-exponential pressure decay in diastole has a very steep down-slope to end-diastole (fig. 5). In the case of a compliant proximal aorta, as axial flow diminishes before closure of the aortic valve, the potential energy stored is expelled as kinetic energy well into the end of diastole. In this case, the slope of the mono-exponential pressure decay is of lesser slope as compared to stiff arteries (fig. 5).
 
-![image](https://user-images.githubusercontent.com/39175662/225768778-cb68b8df-0134-4ee5-badf-9e298221986d.png)
-
+![image](https://user-images.githubusercontent.com/39175662/225768778-cb68b8df-0134-4ee5-badf-9e298221986d.png)  
 Figure 4
 
 Thus, in the young, compliant aorta, flow appears to be continuous and non-pulsatile. Thus, phenomenologically, the heart and arteries mimic and function similarly to a Windkessel. Physiologically, this is known as ventricular-arterial or ventricular-vascular coupling.
 
-![image](https://user-images.githubusercontent.com/39175662/225768879-4d8a164a-d001-48dd-984b-c482fce6be68.png)
-
+![image](https://user-images.githubusercontent.com/39175662/225768879-4d8a164a-d001-48dd-984b-c482fce6be68.png)  
 Figure 5
 
 Numerous studies have shown that the magnitude of isovolumic <sub>LV</sub>dP(t)/dt<sub>max</sub> is, by magnitude, between two (2) to three (3) times greater than radial (R) artery (RA) dP(t)/dt<sub>max</sub> (i.e. <sub>RA</sub>dP(t)/dt<sub>max</sub>). This relationship holds over the full gamut of preload, afterload, and contractility changes. Inspection and interpretation of differential equation 7 shows that isovolumic (<sub>LV</sub>dP(t)/dt<sub>max</sub>)is affected only by the maximum rate of change of force, dF(t)/dt<sub>max</sub>, whereas peripheral arterial dP(t)/dt<sub>max</sub> (i.e. <sub>RA</sub>dP(t)/dt<sub>max</sub>) is affected by locally applied force (F), the rate of change of force (dF(t)/dt) to the radial artery, the change of internal surface area (dA(t)) and the rate of change of the cross-sectional and internal surface area of the radial artery (dA(t)/dt). Clearly, the reduction of force (F) and the rate of change of force (dF(t)/dt) in the radial artery during ejection are less than that of the left ventricle during isovolumic systole. Additionally, subtraction of the rhs of the differential of peripheral arteries further reduces <sub>RA</sub>dP(t)/dt<sub>max</sub>. Inspection of the rhs of the differential can be interpreted as follows: dA(t)/dt<sub>max</sub> is of trivial consequence as a function of stiff arterial walls resisting change in radial artery internal and cross-sectional area A (i.e. dA→0). However, while the magnitude of force F applied to the radial arterial wall is somewhat diminished, by percentage, the internal surface area A decreases more than the reduction in force.     Therefore, the ratio of F/A2 in the RA is undoubtedly greater than F/A2 in the proximal aorta. This predicts that proximal aortic maximum dP(t)/dt would be greater than <sub>RA</sub>dP(t)/dt<sub>max</sub>, which is true.  However, due to the much greater rate of change of proximal aortic dA(t)/dt<sub>max</sub>, versus the radial artery <sub>RA</sub>dA(t)/dt<sub>max</sub>, this somewhat attenuates the difference. Thus, even if the maximum rate of change of force in the radial artery (<sub>RA</sub>dF(t)/dt<sub>max</sub>) were equivalent to the maximum rate of change of force in the left ventricle during isovolumic systole (<sub>LV</sub>dP(t)/dt<sub>max</sub>) (which it isn’t), the subtraction of the rhs of the differential would still render <sub>RA</sub>dP/dt<sub>max</sub> less than <sub>LV</sub>dP(t)/dt<sub>max</sub>. Recent studies have shown that, while diminished, in many clinical scenarios, relative change in <sub>RA</sub>dP(t)/dt<sub>max</sub> is a valid surrogate for changes in isovolumic <sub>LV</sub>dP(t)/dt<sub>max</sub>. It is interesting to note that, pulse pressure (ΔP, SBP-DBP) progressively increases as the arteries monotonically taper down the arterial tree. As force F decreases, A decreases by percentage even more. Thus, the ratio of ΔA/ΔF decreases as arterial vessels continue to taper down the arterial tree. It is interesting to note that, increased pulse pressure ΔP is associated with increased systolic pressure and decreased diastolic pressure. The magnitude of ΔP is important in the diagnosis and treatment of increased systemic arterial pressure (hypertension).
@@ -329,8 +321,7 @@ The information provided in this document represents an analytical unpublished a
 
 **Detailed Explanation of Contractility**
 
-![image](https://user-images.githubusercontent.com/39175662/225771296-f32475af-17fe-44ef-8e13-3e7e47b587d0.png)
-
+![image](https://user-images.githubusercontent.com/39175662/225771296-f32475af-17fe-44ef-8e13-3e7e47b587d0.png)  
 Figure 6
 
 The pressure volume loop in Figure 6 shows that increased Stroke Volume (SV) is a consequence of increased dP/dt<sub>max</sub>. The salient aspects of TREV:
@@ -343,8 +334,7 @@ The pressure volume loop in Figure 6 shows that increased Stroke Volume (SV) is 
 
 Regarding the slope of the LV end-systolic pressure-volume relationship (LVESPVR), consider point 4, which represents LVESP, the greater this value implies that, the greater the intrinsic contractility of the LV. This generates the highest isovolumic pressure (point 2 to point 3) and rate of change of pressure (dP(t)/dt<sub>max</sub>) (point 2 to point 3). The longer the ejection phase of LV systole (point 3 to point 4) at the greatest ejection rate of LV volume, will generate the smallest end-systolic volume (point 1).
 
-![image](https://user-images.githubusercontent.com/39175662/225771561-961f12ec-fc14-4188-9903-a14ce28fe94f.png)
-
+![image](https://user-images.githubusercontent.com/39175662/225771561-961f12ec-fc14-4188-9903-a14ce28fe94f.png)  
 Figure 7
 
 In Figure 7, note that, at aortic valve closure (point 4 on Figure 6) the  higher pressure at aortic valve closure at the dicrotic notch, LVEDV(blue line) is inversely related to the ventricular end-systolic pressure (red line). This is precisely the relationship of point 4 and point 1 on figure 6. Specifically, as point 4 moves up and to the left, left ventricular end-systolic volume (point 1) moves the left as well. At a constant LVEDV, with the end-systolic volume moving to the left, produces increased SV. That is, the arrow in the middle of the ESPVR increases in breadth. The smaller the LVESV simply means that a greater percentage of the LVEDV has been ejected. Putting this description in clinical context, the smaller the LVESV, the higher the ejection fraction (EF). The EF is given mathematically as, (LVEDV-LVESV/LVEDV). This means that, the larger the numerator, the higher the quotient, which represents a higher EF. Since SV = LVEDV-LVESV, the EF can be expressed as, SV/LVEDV. The greater the slope of the ESPVR, the greater the EF. Clearly, the highest LV pressure, attained in the shortest period of time from closure of the mitral valve to aortic valve opening (points 2 to 3 on the ESPVR), and generating the greatest volume of blood ejected during the ejection phase of LV systole, represents the power of the heart considered as a reciprocating mechanical pump. Thus, the higher the LV-ESP, in conjunction with the smallest LV-ESV generates a greater slope (pressure increases on the y-axis, as ESV decreases on the x-axis).
