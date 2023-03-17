@@ -39,7 +39,7 @@ The following figure demonstrates the ECG wave in channel 1 (in mvolts) and Z(t)
 
 We can use the acceleration curve to tag several time points. The first flag in the figure above is the initiation of the pressure wave that reaches the arteries in the arm and influences red blood cell orientation and impedance. The second flag corresponds to the time when a change in stroke velocity is at a maximum: dZ(t)/dt-max. We can use the second time point to synchronize multiple heart beats rather than the R peak of the ECG. The third flag is when impedance has returned to baseline (the end of the pressure or flow change). The duration from the first to the third time point defines the systolic flow time (SFT), analogous to LVET.
 
-**3: Contractility.** We can also take the derivative of acceleration (known in engineering as the jerk) to define when peak acceleration occurs dZ2(t)/dt2 in units of Ohms/sec^3 as shown in channel 3. This can be interpreted as the strength with which the acceleration is generated. Since this is occurring at the moment the valve is opening, it will be determined mainly by the magnitude of intraventricular pressure that was generated during isovolumic systolic contraction. That is, the jerk is an excellent index of left ventricle contractility (Con). In the derivation sections to follow, it can be shown that this relative estimate of contractility is uninfluenced by vascular compliance, arterial flow effects etc. Notice how the height of the Con wave can be used as the measure of contractility.
+**3: Contractility.** We can also take the derivative of acceleration (known in engineering as the jerk) to define when peak acceleration occurs dZ2(t)/dt2 in units of Ohms/sec<sup>3</sup> as shown in channel 3. This can be interpreted as the strength with which the acceleration is generated. Since this is occurring at the moment the valve is opening, it will be determined mainly by the magnitude of intraventricular pressure that was generated during isovolumic systolic contraction. That is, the jerk is an excellent index of left ventricle contractility (Con). In the derivation sections to follow, it can be shown that this relative estimate of contractility is uninfluenced by vascular compliance, arterial flow effects etc. Notice how the height of the Con wave can be used as the measure of contractility.
 
 ![image](https://user-images.githubusercontent.com/39175662/225705160-c05b9c13-c20d-4b3b-bbde-06e386d7594c.png)
 
@@ -53,7 +53,7 @@ _Before exercise:_
 _After exercise:_
 ![image](https://user-images.githubusercontent.com/39175662/225742794-550ab827-4a4e-481b-8019-6e8d5f4b76a4.png)
 
-Heart rate has increased from 65.1 to 96.9 BPM (48%). Contractility (measured from the jerk) increased from to 9.75 to 18.92 ohms/sec^3 (94%). There is also a shortening of the SFT (38%).
+Heart rate has increased from 65.1 to 96.9 BPM (48%). Contractility (measured from the jerk) increased from to 9.75 to 18.92 ohms/sec<sup>3</sup> (94%). There is also a shortening of the SFT (38%).
 
 ### Contractility - Example 2: The Cold Pressor Test
 
@@ -226,7 +226,7 @@ Note how the temporal landmarks on the physiologic hemodynamic diagram on the le
 
 Figure 3
 
-**Relationship to TREV:** The 2nd time-derivative, d^2Z(t)/dt^2 max (ohm/s^3) is an index of Contractility. This Contractility Index occurs at the instant of aortic valve opening, before any volume changes occur. In essence, this Contractility Index is the ohmic image of isovolumic dP(t)/dt max and the rate of change of dP(t)/dt max, which is, d^2P(t)/dt^2 max.   This Contractility Index is a valid alternative to historical isovolumic contractility indexes.
+**Relationship to TREV:** The 2nd time-derivative, d<sup>2</sup>Z(t)/dt<sup>2</sup> max (ohm/s<sup>3</sup>) is an index of Contractility. This Contractility Index occurs at the instant of aortic valve opening, before any volume changes occur. In essence, this Contractility Index is the ohmic image of isovolumic dP(t)/dt max and the rate of change of dP(t)/dt max, which is, d<sup>2</sup>P(t)/dt<sup>2</sup> max.   This Contractility Index is a valid alternative to historical isovolumic contractility indexes.
 
 # V. Principal Equations 
 Because the arterial system is compliant and not made of rigid pipes, the relationship between changes of pressure distal to the aortic valve and left ventricular pressure are not 1:1. Here, we develop analytical methods for the assessment of Isovolumic Rate of Change of Left Ventricular Pressure (<sub>LV</sub>dP(t)/dt), Ejection Rate of Change of Radial Artery Pressure (<sub>RA</sub>dP(t)/dt), and Dynamic Compliance of the vasculature.
