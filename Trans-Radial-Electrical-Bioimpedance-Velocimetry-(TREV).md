@@ -31,24 +31,24 @@ The following is a review of the TREV impedance signal and its transforms along 
 
 The following figure demonstrates the ECG wave in channel 1 (in mvolts) and Z(t) = impedance (in units of ohms/s) along the forearm in channel 2. Note that the convention in impedance cardiography is to use units Z = ohms per second. This departs from usage of Z in other branches of physics where Z is a static measure of impedance and expressed in units of ohms (Bernstein, Henry, Banet, & Dittrich, 2012). To aid in visualization, the data represents 10 heart beats averaged together. Notice how there is an abrupt drop in impedance shortly after the QRS complex of the ECG.
 
-![image](https://user-images.githubusercontent.com/39175662/225702086-e2c08cf7-7151-458e-9bb5-3c6b9bb6e30e.png)
+![image](https://user-images.githubusercontent.com/39175662/226059266-0d948d41-f535-4dc6-8fea-a7feec43cef2.png)
 
 **2: Acceleration.** A key idea behind TREV is that a pressure wave related to cardiac stroke velocity at the opening of the aortic valve can lead to a rapid change in red blood cell orientation and drop in impedance in the forearm. To better characterize the rate of change in impedance, we take the derivative dZ/dt, which we will refer to as acceleration (Acc). The sign of Acc has been flipped to aid visualization in channel 4. (Increased Acc = Increased pressure wave).
 
-![image](https://user-images.githubusercontent.com/39175662/225705781-d5d97ef5-c0fa-438f-a4a8-5dfcbfe3da00.png)
+![image](https://user-images.githubusercontent.com/39175662/226059525-f8fb3291-279f-4d3c-8b4a-9316cd18721d.png)
 
 We can use the acceleration curve to tag several time points. The first flag in the figure above is the initiation of the pressure wave that reaches the arteries in the arm and influences red blood cell orientation and impedance. The second flag corresponds to the time when a change in stroke velocity is at a maximum: dZ(t)/dt-max. We can use the second time point to synchronize multiple heart beats rather than the R peak of the ECG. The third flag is when impedance has returned to baseline (the end of the pressure or flow change). The duration from the first to the third time point defines the systolic flow time (SFT), analogous to LVET.
 
 **3: Contractility.** We can also take the derivative of acceleration (known in engineering as the jerk) to define when peak acceleration occurs dZ2(t)/dt2 in units of Ohms/sec<sup>3</sup> as shown in channel 3. This can be interpreted as the strength with which the acceleration is generated. Since this is occurring at the moment the valve is opening, it will be determined mainly by the magnitude of intraventricular pressure that was generated during isovolumic systolic contraction. That is, the jerk is an excellent index of left ventricle contractility (Con). In the derivation sections to follow, it can be shown that this relative estimate of contractility is uninfluenced by vascular compliance, arterial flow effects etc. Notice how the height of the Con wave can be used as the measure of contractility.
 
-![image](https://user-images.githubusercontent.com/39175662/225705160-c05b9c13-c20d-4b3b-bbde-06e386d7594c.png)
+![image](https://user-images.githubusercontent.com/39175662/226065458-0c184abd-a28e-4e52-8c9d-ac472498be65.png)
 
 ### Contractility - Example 1: What happens with exercise?
 
 Immediately after exercising we would predict increased heart rate and contractility due to increased sympathetic drive. In this example, the participant was recorded at rest and after riding a stationary bicycle.
 
 _Before exercise:_
-![image](https://user-images.githubusercontent.com/39175662/225705160-c05b9c13-c20d-4b3b-bbde-06e386d7594c.png)
+![image](https://user-images.githubusercontent.com/39175662/226065458-0c184abd-a28e-4e52-8c9d-ac472498be65.png)
 
 _After exercise:_
 ![image](https://user-images.githubusercontent.com/39175662/225742794-550ab827-4a4e-481b-8019-6e8d5f4b76a4.png)
