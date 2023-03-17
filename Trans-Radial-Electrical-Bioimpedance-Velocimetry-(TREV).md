@@ -65,24 +65,20 @@ TREV Strip Electrode Array was placed on the left arm of a participant. The righ
 
 A PVC is a relatively common event where the heartbeat is initiated by fibers in the ventricles rather than by the sinoatrial node. PVCs may cause no symptoms or may be perceived as a "skipped beat" or felt as palpitations in the chest. Single beat PVCs do not usually pose a danger. Because the beat is out of rhythm with the normal filling time and atrial contraction, the isovolumic change in ventricular pressure is reduced, resulting in a reduced pressure wave. In case 1, note the near absence of an Acceleration and Contractility wave and in case 2, channel 6 demonstrates an associated transient drop in blood pressure (BP) in addition to the absent acceleration wave.
 
-_Case 1_
-![image](https://user-images.githubusercontent.com/39175662/225746230-8e77111a-1181-4b0d-ba69-164485320468.png)
-
+_Case 1_  
+![image](https://user-images.githubusercontent.com/39175662/225746230-8e77111a-1181-4b0d-ba69-164485320468.png)  
 PVC Occurrence Phenomenon 1
 
-_Case 2_
-![image](https://user-images.githubusercontent.com/39175662/225747279-2e7a7e67-ed62-4e72-ae6f-1105b62d295e.png)
-
+_Case 2_  
+![image](https://user-images.githubusercontent.com/39175662/225747279-2e7a7e67-ed62-4e72-ae6f-1105b62d295e.png)  
 PVC Occurrence Phenomenon 2
 
 ### Acceleration x Contractility - Example 4: The impact of exercise on the Acceleration x Contractility Index.
 
 An alternative measure of left ventricle contractility is the Acceleration x Contractility Index (ACI). ACI is defined as the cyclic Acceleration (channel 41) multiplied by the cyclic Contractility (channel 43).
 
-![image](https://user-images.githubusercontent.com/39175662/225748875-cf5fefb6-f97f-4239-8894-bbe929bde510.png)
-
-_Exercise example_
-ACI: (Acceleration pk) x (Contractility pk) - before and after exercise
+![image](https://user-images.githubusercontent.com/39175662/225748875-cf5fefb6-f97f-4239-8894-bbe929bde510.png)  
+_Exercise example_ ACI: (Acceleration pk) x (Contractility pk) - before and after exercise
 
 Note the changes in value of ACI before and after exercise (channel 47).  Prior to exercise, in the preceding 60 second period, ACI averaged less than 0.10.  After exercise, in the subsequent 60 second period, ACI averaged above 0.30 and captures the recovery process. The speed of this recovery has been used to assess individual differences in stress resilience.
 
